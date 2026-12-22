@@ -1,0 +1,1209 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#4E2712">
+<title>ÔN TẬP TƯ TƯỞNG HỒ CHÍ MINH VỀ QUÂN SỰ – 80 CÂU | DYNAMO</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 68 68'%3E%3Crect width='68' height='68' rx='15' fill='%233B1E0E'/%3E%3Cpath fill='%23FFFFFF' d='M11 10 H34 L29 21 H22 V41 L11 56 Z'/%3E%3Cpath fill='%23FFFFFF' d='M41.5 10.8 C53 13 60 22 60 34 C60 47.5 50.5 57 36 57 H21.5 L27.5 46 H35 C43.2 46 48.5 41.3 48.5 34 C48.5 27.1 43.8 22.4 36.8 21.3 Z'/%3E%3Cpolygon fill='%23FBBF24' points='38.5,10 23.5,36 33,36 25.5,57 44,31 34.5,31'/%3E%3C/svg%3E">
+<style>
+:root{
+  --earth-950:#26130A;
+  --earth-900:#3B1E0E;
+  --earth-800:#5A2D14;
+  --amber-700:#8F4318;
+  --amber-600:#AD511D;
+  --gold-500:#D98A26;
+  --gold-400:#FBBF24;
+  --pale:#FDF3E6;
+  --pale-strong:#F9E5C9;
+  --bg:#F8F4EE;
+  --surface:#FFFFFF;
+  --surface-alt:#F4EDE3;
+  --ink:#231A14;
+  --muted:#6E5D50;
+  --line:#E5DBD0;
+  --line-strong:#D2C2B0;
+  --good:#1F7A4C;
+  --good-bg:#ECFDF3;
+  --good-border:#75C69B;
+  --bad:#B91C1C;
+  --bad-bg:#FEF2F2;
+  --bad-border:#E2827B;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+}
+header{
+  position:relative;
+  overflow:hidden;
+  background:
+    radial-gradient(circle at 88% 18%, rgba(251,191,36,0.20) 0%, rgba(251,191,36,0) 46%),
+    linear-gradient(132deg, var(--earth-950) 0%, var(--earth-800) 54%, var(--amber-700) 100%);
+  color:#FFF;
+  padding:20px 16px 24px;
+  border-bottom:3px solid var(--gold-500);
+  box-shadow:0 4px 18px rgba(38,19,10,0.16);
+}
+header::after{
+  content:"";
+  position:absolute;
+  right:-45px;
+  top:-30px;
+  width:190px;
+  height:190px;
+  background:linear-gradient(135deg, rgba(251,191,36,0.12), rgba(255,255,255,0.02));
+  transform:rotate(24deg);
+  border-left:2px solid rgba(251,191,36,0.22);
+  pointer-events:none;
+}
+.head{max-width:1000px;margin:auto;position:relative;z-index:1}
+.brand-bar{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  flex-wrap:wrap;
+  margin-bottom:14px;
+  padding-bottom:11px;
+  border-bottom:1px solid rgba(253,243,230,0.16);
+}
+.brand-lockup{
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  text-decoration:none;
+  user-select:none;
+}
+.brand-emblem{
+  width:38px;
+  height:38px;
+  flex:0 0 auto;
+  border-radius:10px;
+  background:rgba(255,255,255,0.09);
+  border:1px solid rgba(251,191,36,0.42);
+  padding:4px;
+  box-shadow:0 2px 8px rgba(0,0,0,0.24);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+.brand-emblem svg{width:100%;height:100%;display:block}
+.brand-wordmark{
+  display:flex;
+  align-items:center;
+  gap:9px;
+  line-height:1;
+}
+.brand-name{
+  font-size:21px;
+  font-weight:900;
+  letter-spacing:0.08em;
+  color:#FFFFFF;
+  text-transform:uppercase;
+}
+.brand-name em{
+  font-style:normal;
+  color:var(--gold-400);
+}
+.brand-divider{
+  width:1.5px;
+  height:17px;
+  background:rgba(255,255,255,0.34);
+}
+.brand-tag{
+  font-size:11.5px;
+  font-weight:700;
+  letter-spacing:0.11em;
+  text-transform:uppercase;
+  color:#F7DEC0;
+}
+.brand-pill{
+  font-size:12px;
+  font-weight:700;
+  color:#FDE6C4;
+  background:rgba(38,19,10,0.42);
+  border:1px solid rgba(251,191,36,0.32);
+  padding:4px 10px;
+  border-radius:99px;
+  letter-spacing:0.03em;
+}
+h1{
+  font-size:clamp(21px,3.8vw,29px);
+  font-weight:850;
+  margin:0 0 5px;
+  letter-spacing:0.01em;
+  color:#FFFFFF;
+}
+header p{margin:0;color:#F3DFC8;font-size:15px}
+.author-bar{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  flex-wrap:wrap;
+  margin-top:11px;
+}
+.author-credit{
+  font-size:13.5px;
+  font-weight:600;
+  color:#F3DFC8;
+  letter-spacing:0.01em;
+}
+.author-credit strong{
+  font-weight:850;
+  letter-spacing:0.06em;
+  color:var(--gold-400);
+}
+.zalo-pill{
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  padding:4px 12px;
+  border-radius:99px;
+  background:rgba(38,19,10,0.48);
+  border:1px solid rgba(251,191,36,0.52);
+  color:#FFF4E0;
+  font-size:13px;
+  font-weight:750;
+  text-decoration:none;
+  line-height:1.35;
+  box-shadow:0 2px 6px rgba(0,0,0,0.18);
+  transition:background .15s,border-color .15s,transform .1s,box-shadow .15s;
+}
+.zalo-pill:hover{
+  background:rgba(251,191,36,0.22);
+  border-color:var(--gold-400);
+  color:#FFFFFF;
+  box-shadow:0 3px 10px rgba(0,0,0,0.24);
+}
+.zalo-pill:active{transform:translateY(1px)}
+.zalo-pill:focus-visible{outline:2px solid var(--gold-400);outline-offset:2px}
+main{max-width:1000px;width:100%;margin:20px auto;padding:0 14px 32px;flex:1}
+.panel,.question-card{
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:16px;
+  padding:18px;
+  margin-bottom:15px;
+  box-shadow:0 4px 14px rgba(59,30,14,0.05);
+}
+h2{font-size:20px;margin:0 0 10px;color:var(--earth-900)}
+h3{font-size:17px;margin:0 0 8px;color:var(--earth-900)}
+label{font-weight:600;color:var(--earth-900)}
+input[type="text"],input:not([type]){
+  font:inherit;
+  padding:11px 13px;
+  border:1.5px solid var(--line-strong);
+  border-radius:10px;
+  width:100%;
+  max-width:430px;
+  background:#FFFDFB;
+  color:var(--ink);
+  margin-top:6px;
+  transition:border-color .15s,box-shadow .15s;
+}
+input[type="text"]:focus,input:not([type]):focus{
+  outline:none;
+  border-color:var(--amber-600);
+  box-shadow:0 0 0 3px rgba(173,81,29,0.16);
+}
+button{
+  font:inherit;
+  font-weight:700;
+  border:0;
+  border-radius:10px;
+  padding:11px 16px;
+  cursor:pointer;
+  background:linear-gradient(180deg, var(--amber-600), var(--amber-700));
+  color:#FFF;
+  box-shadow:0 2px 6px rgba(143,67,24,0.22);
+  transition:transform .08s,filter .15s,background .15s;
+}
+button:hover:not(:disabled){filter:brightness(1.06)}
+button:active:not(:disabled){transform:translateY(1px)}
+button.secondary{
+  background:var(--surface-alt);
+  color:var(--earth-800);
+  border:1px solid var(--line-strong);
+  box-shadow:none;
+}
+button.secondary:hover:not(:disabled){background:#ECE1D2;filter:none}
+button.danger{
+  background:var(--bad-bg);
+  color:var(--bad);
+  border:1px solid #F3C3C0;
+  box-shadow:none;
+}
+button:disabled{opacity:.45;cursor:not-allowed;box-shadow:none}
+.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:13px}
+.muted{color:var(--muted);font-size:14px}
+.recent-box{margin-top:12px}
+.recent-chips{display:flex;gap:7px;flex-wrap:wrap;margin-top:6px}
+.chip{
+  font-size:13px;
+  font-weight:650;
+  padding:5px 11px;
+  border-radius:99px;
+  background:var(--pale);
+  color:var(--earth-800);
+  border:1px solid #E8C79E;
+  cursor:pointer;
+  box-shadow:none;
+}
+.chip:hover{background:var(--pale-strong)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-bottom:15px}
+.part{
+  border:1px solid var(--line);
+  border-radius:14px;
+  padding:14px;
+  background:var(--surface);
+  display:flex;
+  flex-direction:column;
+  gap:7px;
+  min-width:0;
+  position:relative;
+  transition:border-color .15s,box-shadow .15s;
+}
+.part:hover{border-color:var(--line-strong);box-shadow:0 4px 12px rgba(59,30,14,0.07)}
+.part.exam-card{
+  background:linear-gradient(180deg, #FFFDF9 0%, #FDF5EA 100%);
+  border-color:#E5C294;
+}
+.part-head{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap}
+.part strong{font-size:16.5px;color:var(--earth-900)}
+.part-badge{
+  font-size:11px;
+  font-weight:800;
+  padding:2px 8px;
+  border-radius:99px;
+  letter-spacing:0.04em;
+  text-transform:uppercase;
+  background:var(--surface-alt);
+  color:var(--earth-800);
+}
+.part.exam-card .part-badge{
+  background:#FDE4B8;
+  color:#7A330E;
+}
+.part small{color:var(--muted);line-height:1.4;font-size:13.5px}
+.part button{margin-top:auto;align-self:flex-start;padding:9px 13px;font-size:14px;white-space:normal}
+.hidden{display:none!important}
+.topline{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}
+.progress{height:9px;background:#EAE0D3;border-radius:99px;overflow:hidden;margin:12px 0 4px}
+.progress span{
+  display:block;
+  height:100%;
+  background:linear-gradient(90deg, var(--amber-700), var(--gold-500));
+  width:0;
+  transition:width .25s ease;
+}
+.qnum{font-size:13.5px;color:var(--amber-700);font-weight:750}
+#originalNo{display:none!important}
+.question-nav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:7px;margin-top:12px}
+.question-nav button{
+  padding:8px 4px;
+  font-size:13.5px;
+  background:#FFF;
+  color:var(--ink);
+  border:1px solid var(--line);
+  border-radius:9px;
+  box-shadow:none;
+}
+.question-nav button.answered:not(.current){
+  background:var(--pale);
+  border-color:var(--gold-500);
+  color:var(--earth-800);
+}
+.question-nav button.nav-good:not(.current){
+  background:var(--good-bg);
+  border-color:var(--good-border);
+  color:var(--good);
+}
+.question-nav button.nav-bad:not(.current){
+  background:var(--bad-bg);
+  border-color:var(--bad-border);
+  color:var(--bad);
+}
+.question-nav button.current{
+  background:var(--earth-800);
+  color:#FFF;
+  border-color:var(--earth-800);
+  box-shadow:0 0 0 2px rgba(217,138,38,0.35);
+}
+.question-nav button:focus-visible{outline:3px solid var(--gold-500);outline-offset:2px}
+@media(min-width:600px){.question-nav{grid-template-columns:repeat(10,minmax(0,1fr))}}
+.qtext{font-size:18px;font-weight:700;margin:6px 0 12px;white-space:pre-wrap;color:var(--earth-950)}
+.hint-pill{
+  display:inline-block;
+  font-size:13px;
+  font-weight:650;
+  color:var(--earth-800);
+  background:var(--surface-alt);
+  border:1px solid var(--line);
+  padding:4px 10px;
+  border-radius:8px;
+  margin-bottom:6px;
+}
+.opt{
+  display:flex;
+  gap:10px;
+  align-items:flex-start;
+  padding:12px 13px;
+  border:1.5px solid var(--line);
+  border-radius:12px;
+  margin:9px 0;
+  cursor:pointer;
+  background:#FFF;
+  transition:border-color .12s,background .12s;
+}
+.opt:hover{border-color:var(--line-strong);background:#FFFCF8}
+.opt input{width:18px;height:18px;margin:3px 0 0;flex:0 0 auto;accent-color:var(--amber-700)}
+.opt.selected{border-color:var(--amber-600);background:var(--pale)}
+.opt.correct{border-color:var(--good);background:var(--good-bg)}
+.opt.wrong{border-color:var(--bad);background:var(--bad-bg)}
+.opt .letter{font-weight:800;min-width:23px;color:var(--earth-800)}
+.opt .otext{white-space:pre-wrap}
+.feedback{margin-top:12px;padding:12px 14px;border-radius:11px;font-weight:700}
+.feedback.good{background:var(--good-bg);color:var(--good);border:1px solid var(--good-border)}
+.feedback.bad{background:var(--bad-bg);color:var(--bad);border:1px solid var(--bad-border)}
+.nav{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-top:15px}
+.smallbtn{padding:7px 11px;font-size:13px}
+.result-summary{
+  padding:20px;
+  border-top:4px solid var(--gold-500);
+}
+.result-brand-stamp{
+  display:inline-flex;
+  align-items:center;
+  gap:7px;
+  font-size:12px;
+  font-weight:800;
+  letter-spacing:0.08em;
+  text-transform:uppercase;
+  color:var(--amber-700);
+  background:var(--pale);
+  border:1px solid #E9C79B;
+  padding:4px 10px;
+  border-radius:99px;
+  margin-bottom:10px;
+}
+.score-banner{
+  display:flex;
+  align-items:baseline;
+  gap:14px;
+  flex-wrap:wrap;
+  padding:14px 16px;
+  border-radius:14px;
+  background:linear-gradient(135deg, #FDF5E8 0%, #F8E8CF 100%);
+  border:1px solid #E6C79C;
+  margin:14px 0;
+}
+.score-ten{font-size:30px;font-weight:900;color:var(--earth-900);line-height:1.1}
+.score-detail{font-size:16px;font-weight:700;color:var(--amber-700)}
+.result-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0 18px}
+.result-stats div{
+  background:var(--surface-alt);
+  border:1px solid var(--line);
+  border-radius:14px;
+  padding:13px 8px;
+  text-align:center;
+  display:flex;
+  flex-direction:column;
+  gap:2px;
+}
+.result-stats .stat-good strong{color:var(--good)}
+.result-stats .stat-bad strong{color:var(--bad)}
+.result-stats .stat-blank strong{color:var(--muted)}
+.result-stats strong{font-size:26px}
+.result-stats span{font-size:14px;font-weight:650;color:var(--muted)}
+.filter-bar{display:flex;gap:7px;flex-wrap:wrap;margin-top:14px}
+.filter-btn{
+  font-size:13.5px;
+  padding:7px 12px;
+  border-radius:99px;
+  background:var(--surface-alt);
+  color:var(--earth-800);
+  border:1px solid var(--line-strong);
+  box-shadow:none;
+}
+.filter-btn.active{
+  background:var(--earth-800);
+  color:#FFF;
+  border-color:var(--earth-800);
+}
+.review-entry{border-top:1px solid var(--line);padding:18px 0}
+.review-entry:first-child{border-top:0}
+.review-entry h3{font-size:18px;line-height:1.5;margin:9px 0 11px;color:var(--earth-950)}
+.status-tag{display:inline-block;border-radius:99px;padding:5px 12px;font-weight:800;font-size:12.5px}
+.status-tag.good{background:var(--good-bg);color:var(--good);border:1px solid var(--good-border)}
+.status-tag.bad{background:var(--bad-bg);color:var(--bad);border:1px solid var(--bad-border)}
+.status-tag.blank{background:#EFEAE3;color:#65584D;border:1px solid #D8CFC3}
+.review-line{margin:8px 0;font-size:15.5px;line-height:1.55}
+.review-line strong{font-weight:750;color:var(--earth-900)}
+footer{
+  border-top:1px solid var(--line);
+  background:#F2EAE0;
+  padding:14px 16px;
+  text-align:center;
+  font-size:13.5px;
+  color:var(--muted);
+}
+.footer-inner{
+  max-width:1000px;
+  margin:auto;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  flex-wrap:wrap;
+}
+.footer-brand{
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  font-weight:850;
+  letter-spacing:0.06em;
+  color:var(--earth-900);
+}
+.footer-brand em{font-style:normal;color:var(--amber-700)}
+.footer-brand svg{width:18px;height:18px;flex:0 0 auto}
+@media(max-width:600px){
+  main{margin-top:12px}
+  .panel,.question-card{padding:14px}
+  .grid{grid-template-columns:1fr}
+  .qtext{font-size:17px}
+  .nav button{flex:1 1 calc(50% - 6px)}
+  .result-stats strong{font-size:23px}
+  .score-ten{font-size:25px}
+  .brand-pill{display:none}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="head">
+    <div class="brand-bar">
+      <div class="brand-lockup" aria-label="Thương hiệu DYNAMO">
+        <span class="brand-emblem" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 68 68">
+            <path fill="#FFFFFF" d="M11 10 H34 L29 21 H22 V41 L11 56 Z"/>
+            <path fill="#FFFFFF" d="M41.5 10.8 C53 13 60 22 60 34 C60 47.5 50.5 57 36 57 H21.5 L27.5 46 H35 C43.2 46 48.5 41.3 48.5 34 C48.5 27.1 43.8 22.4 36.8 21.3 Z"/>
+            <polygon fill="#FBBF24" points="38.5,10 23.5,36 33,36 25.5,57 44,31 34.5,31"/>
+          </svg>
+        </span>
+        <span class="brand-wordmark">
+          <span class="brand-name">DYNA<em>MO</em></span>
+          <span class="brand-divider" aria-hidden="true"></span>
+          <span class="brand-tag">Smart Quiz Engine</span>
+        </span>
+      </div>
+      <span class="brand-pill" id="bankBadge">Hệ thống Luyện thi Chuẩn hóa</span>
+    </div>
+    <h1>ÔN TẬP TƯ TƯỞNG HỒ CHÍ MINH VỀ QUÂN SỰ – 80 CÂU</h1>
+    <p>Phân phần theo số đáp án đúng · Thi tổng hợp · Theo dõi câu sai</p>
+    <div class="author-bar">
+      <span class="author-credit">Số hóa &amp; Phát triển: <strong>DYNAMO</strong></span>
+      <a class="zalo-pill" href="https://zalo.me/0393850549" target="_blank" rel="noopener noreferrer" aria-label="Kết nối Zalo DYNAMO">
+        <span aria-hidden="true">💬</span>
+        <span>Kết nối Zalo →</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<main>
+<section id="home">
+  <div class="panel" id="loginPanel">
+    <h2>Thông tin người làm bài</h2>
+    <label for="learner">Nhập họ tên để lưu kết quả và danh sách câu sai riêng:</label><br>
+    <input id="learner" type="text" placeholder="Ví dụ: Nguyễn Thành Công..." autocomplete="name">
+    <div id="recentBox" class="recent-box hidden">
+      <div class="muted">Chọn nhanh hồ sơ đã lưu trên thiết bị này:</div>
+      <div id="recentChips" class="recent-chips"></div>
+    </div>
+    <p class="muted" style="margin:10px 0 0">Dữ liệu câu sai được lưu cục bộ ngay trên trình duyệt của thiết bị này (hoạt động cả khi không có mạng Internet).</p>
+    <div class="actions"><button type="button" onclick="enterApp()">Vào hệ thống ôn luyện</button></div>
+  </div>
+
+  <div id="dashboard" class="hidden">
+    <div class="panel topline">
+      <div>
+        <h2 id="welcome" style="margin-bottom:3px"></h2>
+        <div class="muted">Chọn học phần ôn tập (có kiểm tra đáp án từng câu) hoặc chế độ thi sát hạch.</div>
+      </div>
+      <button type="button" class="secondary smallbtn" onclick="switchLearner()">Đổi người làm bài</button>
+    </div>
+    <div class="grid" id="parts"></div>
+    <div class="panel">
+      <div class="topline">
+        <div>
+          <h2 style="margin-bottom:3px">Tổng hợp câu sai cần khắc phục</h2>
+          <div class="muted" id="wrongCount"></div>
+        </div>
+        <div class="actions" style="margin-top:0">
+          <button type="button" class="secondary" id="retryWrongBtn" onclick="startWrong()">Làm lại câu sai</button>
+          <button type="button" class="danger smallbtn" id="clearWrongBtn" onclick="clearWrong()">Xóa câu sai</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="quiz" class="hidden">
+  <div class="panel">
+    <div class="topline">
+      <div>
+        <h2 id="quizTitle" style="margin-bottom:3px"></h2>
+        <div class="muted" id="quizSub"></div>
+      </div>
+      <button type="button" class="secondary smallbtn" onclick="confirmExitQuiz()">Thoát bài</button>
+    </div>
+    <div class="topline" style="margin-top:10px">
+      <span id="counter" class="qnum"></span>
+      <span id="answered" class="muted"></span>
+    </div>
+    <div class="progress"><span id="bar"></span></div>
+  </div>
+
+  <div class="panel">
+    <h3>Bảng điều hướng câu hỏi</h3>
+    <div class="muted">Bấm vào số thứ tự bất kỳ để chuyển nhanh đến câu muốn làm.</div>
+    <div id="questionNav" class="question-nav"></div>
+  </div>
+
+  <div class="question-card">
+    <div class="qnum" id="originalNo"></div>
+    <div class="qtext" id="questionText"></div>
+    <div id="multiHint" class="hint-pill"></div>
+    <div id="options"></div>
+    <div id="answerFeedback" class="feedback hidden"></div>
+    <div class="nav">
+      <button type="button" class="secondary" id="prevBtn" onclick="move(-1)">← Câu trước</button>
+      <button type="button" class="secondary" id="nextBtn" onclick="move(1)">Câu tiếp →</button>
+      <button type="button" class="secondary hidden" id="checkBtn" onclick="checkAnswer()">Kiểm tra đáp án</button>
+      <button type="button" id="submitBtn" onclick="submitQuiz()">Nộp bài</button>
+    </div>
+  </div>
+
+  <div class="panel">
+    <div class="muted">Mẹo làm bài: Có thể chuyển qua lại giữa các câu trước khi nộp. Đối với câu có nhiều đáp án đúng, cần tích chọn đầy đủ tất cả các phương án đúng và không chọn phương án nhiễu.</div>
+  </div>
+</section>
+
+<section id="results" class="hidden">
+  <div class="panel result-summary">
+    <div class="result-brand-stamp">
+      <span>⚡ DYNAMO</span> · <span>Báo cáo kết quả bài làm</span>
+    </div>
+    <div class="topline">
+      <div>
+        <h2 style="margin-bottom:3px">Kết quả hoàn thành</h2>
+        <div id="resultSubtitle" class="muted"></div>
+      </div>
+      <div class="actions" style="margin-top:0">
+        <button type="button" onclick="retryCurrent()">Làm lại phần này</button>
+        <button type="button" class="secondary" onclick="goHome()">Về trang chủ</button>
+      </div>
+    </div>
+
+    <div class="score-banner">
+      <div class="score-ten" id="scoreTen">0.00 / 10</div>
+      <div class="score-detail" id="score"></div>
+    </div>
+
+    <div class="result-stats">
+      <div class="stat-good"><strong id="rightCount">0</strong><span>Câu đúng</span></div>
+      <div class="stat-bad"><strong id="wrongCountResult">0</strong><span>Câu sai</span></div>
+      <div class="stat-blank"><strong id="blankCount">0</strong><span>Chưa làm</span></div>
+    </div>
+
+    <div class="topline">
+      <div class="filter-bar" id="reviewFilters">
+        <button type="button" class="filter-btn active" data-filter="all" onclick="setReviewFilter('all')">Tất cả</button>
+        <button type="button" class="filter-btn" data-filter="bad" onclick="setReviewFilter('bad')">Chỉ câu sai</button>
+        <button type="button" class="filter-btn" data-filter="blank" onclick="setReviewFilter('blank')">Chưa làm</button>
+        <button type="button" class="filter-btn" data-filter="good" onclick="setReviewFilter('good')">Câu đúng</button>
+      </div>
+      <button type="button" id="toggleReview" class="secondary smallbtn" onclick="toggleReview()">Ẩn đáp án chi tiết</button>
+    </div>
+  </div>
+  <div class="panel" id="reviewPanel"><div id="review"></div></div>
+</section>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <span class="footer-brand">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 68 68" aria-hidden="true">
+        <rect width="68" height="68" rx="14" fill="#3B1E0E"/>
+        <path fill="#FFFFFF" d="M11 10 H34 L29 21 H22 V41 L11 56 Z"/>
+        <path fill="#FFFFFF" d="M41.5 10.8 C53 13 60 22 60 34 C60 47.5 50.5 57 36 57 H21.5 L27.5 46 H35 C43.2 46 48.5 41.3 48.5 34 C48.5 27.1 43.8 22.4 36.8 21.3 Z"/>
+        <polygon fill="#FBBF24" points="38.5,10 23.5,36 33,36 25.5,57 44,31 34.5,31"/>
+      </svg>
+      <span>DYNA<em>MO</em></span>
+    </span>
+    <span>·</span>
+    <span>Nền tảng Ôn tập &amp; Thi thử Trắc nghiệm của Dynamo</span>
+  </div>
+</footer>
+
+<script>
+const BANK = [{"id": 1, "q": "Câu nói nổi tiếng \"Không có gì quý hơn độc lập, tự do\" của Chủ tịch Hồ Chí Minh được khẳng định trong thời gian nào?", "lockOrder": false, "opts": [{"letter": "A", "text": "Lời kêu gọi toàn quốc kháng chiến (1946).", "correct": false}, {"letter": "B", "text": "Tuyên ngôn Độc lập (1945).", "correct": false}, {"letter": "C", "text": "Lời kêu gọi đồng bào và chiến sĩ cả nước (17/7/1966).", "correct": true}, {"letter": "D", "text": "Di chúc của Người (1969).", "correct": false}]}, {"id": 2, "q": "Bản chất giai cấp của Quân đội nhân dân Việt Nam theo tư tưởng Hồ Chí Minh là gì?", "lockOrder": false, "opts": [{"letter": "A", "text": "Quân đội của nhân dân, do nhân dân vì nhân dân.", "correct": false}, {"letter": "B", "text": "Mang bản chất giai cấp công nhân, gắn bó mật thiết với nhân dân lao động.", "correct": true}, {"letter": "C", "text": "Quân đội mang tính chiến đấu và tính lao động sản xuất.", "correct": false}, {"letter": "D", "text": "Quân đội do Đảng Cộng sản Việt Nam trực tiếp lãnh đạo.", "correct": false}]}, {"id": 3, "q": "Trong nghệ thuật quân sự Việt Nam, chiến tranh nhân dân dưới lăng kính Hồ Chí Minh mang tính chất gì?", "lockOrder": false, "opts": [{"letter": "A", "text": "Toàn dân, toàn diện.", "correct": true}, {"letter": "B", "text": "Lấy ít địch nhiều, lấy nhỏ thắng lớn.", "correct": true}, {"letter": "C", "text": "Kết hợp đấu tranh vũ trang với chính trị, ngoại giao.", "correct": true}, {"letter": "D", "text": "Chỉ đánh du kích.", "correct": false}]}, {"id": 4, "q": "Bản chất tư tưởng quân sự Hồ Chí Minh là gì?", "lockOrder": false, "opts": [{"letter": "A", "text": "Tư tưởng quân sự thuần túy bạo lực.", "correct": false}, {"letter": "B", "text": "Tư tưởng quân sự chú trọng vũ khí hiện đại.", "correct": false}, {"letter": "C", "text": "Tư tưởng quân sự mang tính chất phòng thủ thụ động.", "correct": false}, {"letter": "D", "text": "Tư tưởng quân sự vì độc lập dân tộc, tự do, hạnh phúc của nhân dân.", "correct": true}]}, {"id": 5, "q": "Theo Hồ Chí Minh, mục đích của cuộc chiến tranh chính nghĩa do nhân dân ta tiến hành là gì?", "lockOrder": false, "opts": [{"letter": "A", "text": "Mở rộng bờ cõi quốc gia.", "correct": false}, {"letter": "B", "text": "Tranh giành ảnh hưởng quốc tế.", "correct": false}, {"letter": "C", "text": "Bảo vệ độc lập dân tộc, chủ quyền quốc gia và toàn vẹn lãnh thổ.", "correct": true}, {"letter": "D", "text": "Tiêu diệt triệt để nền kinh tế đối phương.", "correct": false}]}, {"id": 6, "q": "Khái niệm \"Chiến tranh nhân dân\" theo tư tưởng Hồ Chí Minh là cuộc chiến tranh do ai tiến hành?", "lockOrder": false, "opts": [{"letter": "A", "text": "Chỉ do quân đội chính quy thực hiện.", "correct": false}, {"letter": "B", "text": "Do lực lượng công an và dân quân tự vệ thực hiện.", "correct": false}, {"letter": "C", "text": "Toàn dân tiến hành, lực lượng vũ trang nhân dân làm nòng cốt.", "correct": true}, {"letter": "D", "text": "Do các lực lượng tình nguyện quốc tế hỗ trợ.", "correct": false}]}, {"id": 7, "q": "Phương châm chiến lược trong chiến tranh nhân dân chống thực dân Pháp của Hồ Chí Minh là gì?", "lockOrder": false, "opts": [{"letter": "A", "text": "Đánh nhanh thắng nhanh.", "correct": false}, {"letter": "B", "text": "Toàn dân, toàn diện, trường kỳ và tự lực cánh sinh.", "correct": true}, {"letter": "C", "text": "Chờ đợi sự viện trợ của nước ngoài rồi mới đánh.", "correct": false}, {"letter": "D", "text": "Tập trung đánh lớn ở các đô thị ngay từ đầu.", "correct": false}]}, {"id": 8, "q": "Lực lượng vũ trang nhân dân Việt Nam theo tư tưởng Hồ Chí Minh gồm mấy thứ quân?", "lockOrder": false, "opts": [{"letter": "A", "text": "2 thứ quân: Quân đội chính quy và Dân quân tự vệ.", "correct": false}, {"letter": "B", "text": "3 thứ quân: Bộ đội chủ lực, bộ đội địa phương và dân quân tự vệ.", "correct": true}, {"letter": "C", "text": "4 thứ quân: Bộ đội chủ lực, bộ đội địa phương, công an và dân quân.", "correct": false}, {"letter": "D", "text": "1 thứ quân duy nhất là Quân đội quốc gia.", "correct": false}]}, {"id": 9, "q": "Tiền thân của Quân đội nhân dân Việt Nam được thành lập ngày 22/12/1944 có tên là gì?", "lockOrder": false, "opts": [{"letter": "A", "text": "Cứu quốc quân.", "correct": false}, {"letter": "B", "text": "Việt Nam Tuyên truyền Giải phóng quân.", "correct": true}, {"letter": "C", "text": "Đội du kích Bắc Sơn.", "correct": false}, {"letter": "D", "text": "Việt Nam Giải phóng quân.", "correct": false}]}, {"id": 10, "q": "Theo Hồ Chí Minh, nguyên tắc cốt lõi trong xây dựng Quân đội nhân dân Việt Nam là gì?", "lockOrder": false, "opts": [{"letter": "A", "text": "Quân đội chỉ tập trung vào nhiệm vụ huấn luyện chiến đấu.", "correct": false}, {"letter": "B", "text": "Đặt quân đội dưới sự quản lý thuần túy của chính quyền dân sự.", "correct": false}, {"letter": "C", "text": "Xây dựng quân đội theo mô hình đánh thuê chuyên nghiệp.", "correct": false}, {"letter": "D", "text": "Đảng Cộng sản Việt Nam lãnh đạo tuyệt đối, trực tiếp về mọi mặt.", "correct": true}]}, {"id": 11, "q": "Câu nói \"Quân đội ta trung với Đảng, hiếu với dân, sẵn sàng chiến đấu hy sinh vì độc lập tự do của Tổ quốc...\" được Hồ Chí Minh nói vào dịp nào?", "lockOrder": false, "opts": [{"letter": "A", "text": "Ngày thành lập Đội Việt Nam Tuyên truyền Giải phóng quân (1944).", "correct": false}, {"letter": "B", "text": "Đại hội Đảng toàn quốc lần thứ II (1951).", "correct": false}, {"letter": "C", "text": "Kỷ niệm 20 năm thành lập Quân đội nhân dân Việt Nam (1964).", "correct": true}, {"letter": "D", "text": "Lời kêu gọi toàn quốc kháng chiến (1946).", "correct": false}]}, {"id": 12, "q": "Trong tư tưởng Hồ Chí Minh, chức năng của Quân đội nhân dân Việt Nam bao gồm:", "lockOrder": false, "opts": [{"letter": "A", "text": "Đội quân chiến đấu, đội quân công tác, đội quân sản xuất.", "correct": true}, {"letter": "B", "text": "Đội quân chiến đấu và đội quân phòng thủ biên giới.", "correct": false}, {"letter": "C", "text": "Đội quân công tác xã hội và cứu hộ thiên tai.", "correct": false}, {"letter": "D", "text": "Đội quân sản xuất kinh tế thuần túy.", "correct": false}]}, {"id": 13, "q": "Một trong những cơ sở lý luận hình thành tư tưởng quân sự Hồ Chí Minh là:", "lockOrder": false, "opts": [{"letter": "A", "text": "Học thuyết quân sự của phong trào hiệp sĩ trung cổ.", "correct": false}, {"letter": "B", "text": "Chủ nghĩa Mác - Lênin về chiến tranh và quân đội.", "correct": true}, {"letter": "C", "text": "Tư tưởng quân sự thực dân Pháp.", "correct": false}, {"letter": "D", "text": "Các lý thuyết quân sự phương Tây hiện đại.", "correct": false}]}, {"id": 14, "q": "Về mặt nghệ thuật quân sự, phương châm tác chiến nào được Hồ Chí Minh và Đảng ta áp dụng phổ biến trong giai đoạn đầu kháng chiến chống Pháp?", "lockOrder": false, "opts": [{"letter": "A", "text": "Đánh tập trung quy mô lớn.", "correct": false}, {"letter": "B", "text": "Sử dụng không quân đánh phá hậu phương địch.", "correct": false}, {"letter": "C", "text": "Phòng ngự trận địa vững chắc.", "correct": false}, {"letter": "D", "text": "Du kích chiến tiến lên vận động chiến.", "correct": true}]}, {"id": 15, "q": "Tư tưởng \"Tự lực cánh sinh\" trong kháng chiến của Hồ Chí Minh mang ý nghĩa gì?", "lockOrder": false, "opts": [{"letter": "A", "text": "Tuyệt đối không nhận bất kỳ sự giúp đỡ nào từ bên ngoài.", "correct": false}, {"letter": "B", "text": "Dựa vào sức mình là chính, đồng thời tranh thủ tối đa sự ủng hộ quốc tế.", "correct": true}, {"letter": "C", "text": "Chỉ phát triển kinh tế, không phát triển quân sự.", "correct": false}, {"letter": "D", "text": "Đóng cửa biên giới để tự cung tự cấp.", "correct": false}]}, {"id": 16, "q": "Theo Hồ Chí Minh, muốn khởi nghĩa vũ trang thắng lợi thì phải có thời cơ quân sự. Thời cơ đó được gọi là gì?", "lockOrder": false, "opts": [{"letter": "A", "text": "Thời cơ vàng.", "correct": false}, {"letter": "B", "text": "Tình thế cách mạng.", "correct": false}, {"letter": "C", "text": "Thời cơ chín muồi.", "correct": true}, {"letter": "D", "text": "Ý kiến chỉ đạo từ quốc tế.", "correct": false}]}, {"id": 17, "q": "Trận địa chiến tranh nhân dân theo tư tưởng Hồ Chí Minh được xây dựng ở đâu?", "lockOrder": false, "opts": [{"letter": "A", "text": "Chỉ ở vùng rừng núi hiểm trở.", "correct": false}, {"letter": "B", "text": "Chỉ ở các thành phố lớn.", "correct": false}, {"letter": "C", "text": "Trong lòng dân (thế trận lòng dân).", "correct": true}, {"letter": "D", "text": "Dọc theo đường biên giới quốc gia.", "correct": false}]}, {"id": 18, "q": "Tư tưởng quân sự Hồ Chí Minh đặc biệt coi trọng công tác nào sau đây đối với binh lính đối phương?", "lockOrder": false, "opts": [{"letter": "A", "text": "Tiêu diệt triệt để không nương tay.", "correct": false}, {"letter": "B", "text": "Địch vận (vận động, giáo dục, cảm hóa binh lính địch).", "correct": true}, {"letter": "C", "text": "Bắt giữ làm con tin kinh tế.", "correct": false}, {"letter": "D", "text": "Phớt lờ và không quan tâm.", "correct": false}]}, {"id": 19, "q": "Khái niệm \"Kháng chiến toàn diện\" của Hồ Chí Minh nghĩa là đánh địch trên các mặt trận nào?", "lockOrder": false, "opts": [{"letter": "A", "text": "Quân sự, chính trị, kinh tế, văn hóa, ngoại giao.", "correct": true}, {"letter": "B", "text": "Chỉ có mặt trận quân sự và kinh tế.", "correct": false}, {"letter": "C", "text": "Mặt trận ngoại giao và văn hóa thuần túy.", "correct": false}, {"letter": "D", "text": "Mặt trận thông tin và không gian mạng.", "correct": false}]}, {"id": 20, "q": "Bản chất vũ trang quần chúng trong tư tưởng Hồ Chí Minh kế thừa truyền thống nào của lịch sử dân tộc?", "lockOrder": false, "opts": [{"letter": "A", "text": "\"Ngụ binh ư nông\" (Gửi binh ở nông thôn).", "correct": true}, {"letter": "B", "text": "\"Trọng nam khinh nữ\".", "correct": false}, {"letter": "C", "text": "\"Bế quan tỏa cảng\".", "correct": false}, {"letter": "D", "text": "\"Dĩ nông vi bản\".", "correct": false}]}, {"id": 21, "q": "Mục tiêu cuối cùng của nền quốc phòng toàn dân theo tư tưởng Hồ Chí Minh là để làm gì?", "lockOrder": false, "opts": [{"letter": "A", "text": "Đe dọa các nước láng giềng.", "correct": false}, {"letter": "B", "text": "Giữ vững hòa bình, tự vệ và bảo vệ thành quả cách mạng của nhân dân.", "correct": true}, {"letter": "C", "text": "Chuẩn bị cho các cuộc chiến tranh xâm lược.", "correct": false}, {"letter": "D", "text": "Thể hiện sức mạnh khí tài quân sự.", "correct": false}]}, {"id": 22, "q": "Tác phẩm quân sự đầu tiên của Hồ Chí Minh dùng để huấn luyện cán bộ tại Quảng Châu (Trung Quốc) là gì?", "lockOrder": false, "opts": [{"letter": "A", "text": "Cách đánh du kích.", "correct": false}, {"letter": "B", "text": "Đường Kách mệnh.", "correct": true}, {"letter": "C", "text": "Phép dùng binh của Tôn Tử.", "correct": false}, {"letter": "D", "text": "Sửa đổi lối làm việc.", "correct": false}]}, {"id": 23, "q": "Đỉnh cao của nghệ thuật khởi nghĩa vũ trang theo tư tưởng Hồ Chí Minh được chứng minh qua sự kiện nào?", "lockOrder": false, "opts": [{"letter": "A", "text": "Khởi nghĩa Bắc Sơn (1940).", "correct": false}, {"letter": "B", "text": "Khởi nghĩa Nam Kỳ (1940).", "correct": false}, {"letter": "C", "text": "Cách mạng Tháng Tám (1945).", "correct": true}, {"letter": "D", "text": "Chiến dịch Điện Biên Phủ (1954).", "correct": false}]}, {"id": 24, "q": "Khái niệm \"Chính nghĩa\" trong tư tưởng quân sự Hồ Chí Minh gắn liền với điều gì?", "lockOrder": false, "opts": [{"letter": "A", "text": "Độc lập cho dân tộc, tự do hạnh phúc cho nhân dân.", "correct": true}, {"letter": "B", "text": "Quyền lợi của giai cấp bóc lột.", "correct": false}, {"letter": "C", "text": "Việc mở rộng tầm ảnh hưởng quốc gia.", "correct": false}, {"letter": "D", "text": "Sự áp đặt thể chế chính trị lên nước khác.", "correct": false}]}, {"id": 25, "q": "Bản chất của chiến tranh đế quốc xâm lược theo định nghĩa của Hồ Chí Minh là gì?", "lockOrder": false, "opts": [{"letter": "A", "text": "Chiến tranh tự vệ.", "correct": false}, {"letter": "B", "text": "Chiến tranh phi nghĩa, tàn bạo.", "correct": true}, {"letter": "C", "text": "Chiến tranh giải phóng.", "correct": false}, {"letter": "D", "text": "Chiến tranh vì mục đích nhân đạo.", "correct": false}]}, {"id": 26, "q": "Tư tưởng quân sự Hồ Chí Minh là một bộ phận hữu cơ cấu thành trong hệ thống tư tưởng của Người, đúng hay sai?", "lockOrder": false, "opts": [{"letter": "A", "text": "Đúng, đây là bộ phận cốt lõi, chỉ đạo thực tiễn giải phóng dân tộc.", "correct": true}, {"letter": "B", "text": "Sai, tư tưởng quân sự tách rời tư tưởng chính trị.", "correct": false}, {"letter": "C", "text": "Chỉ đúng một phần nhỏ trong giai đoạn kháng chiến chống Pháp.", "correct": false}, {"letter": "D", "text": "Sai, Hồ Chí Minh không có hệ thống tư tưởng quân sự riêng.", "correct": false}]}, {"id": 27, "q": "Hồ Chí Minh đã dịch tác phẩm quân sự kinh điển nào của Trung Quốc ra tiếng Việt nhằm huấn luyện quân sự cho cán bộ?", "lockOrder": false, "opts": [{"letter": "A", "text": "Binh pháp Tôn Tử.", "correct": true}, {"letter": "B", "text": "Binh thư yếu lược.", "correct": false}, {"letter": "C", "text": "Tam quốc diễn nghĩa.", "correct": false}, {"letter": "D", "text": "Vạn Kiếp tông bí truyền thư.", "correct": false}]}, {"id": 28, "q": "Nhận định nào sau đây đúng về mối quan hệ giữa chính trị và quân sự trong tư tưởng Hồ Chí Minh?", "lockOrder": false, "opts": [{"letter": "A", "text": "Quân sự quyết định chính trị.", "correct": false}, {"letter": "B", "text": "Chính trị phục tùng quân sự.", "correct": false}, {"letter": "C", "text": "Quân sự phải phục tùng chính trị, chính trị là gốc.", "correct": true}, {"letter": "D", "text": "Quân sự và chính trị hoàn toàn độc lập với nhau.", "correct": false}]}, {"id": 29, "q": "Thế trận quốc phòng toàn dân theo tư tưởng Hồ Chí Minh được xây dựng vững chắc nhất trên cơ sở nào?", "lockOrder": false, "opts": [{"letter": "A", "text": "Hệ thống đồn bốt kiên cố.", "correct": false}, {"letter": "B", "text": "Vũ khí hạt nhân răn đe.", "correct": false}, {"letter": "C", "text": "\"Thế trận lòng dân\" vững chắc.", "correct": true}, {"letter": "D", "text": "Đường biên giới khép kín.", "correct": false}]}, {"id": 30, "q": "Khái niệm \"Kháng chiến toàn dân\" của Hồ Chí Minh đòi hỏi lực lượng nào phải tham gia đánh giặc?", "lockOrder": false, "opts": [{"letter": "A", "text": "Bất kỳ đàn ông, đàn bà, người già, người trẻ, không chia tôn giáo, đảng phái.", "correct": true}, {"letter": "B", "text": "Chỉ những người trong độ tuổi nghĩa vụ quân sự.", "correct": false}, {"letter": "C", "text": "Chỉ có công nhân và nông dân.", "correct": false}, {"letter": "D", "text": "Lực lượng quân đội chuyên nghiệp và công an.", "correct": false}]}, {"id": 31, "q": "Nội dung kháng chiến về \"Kinh tế\" theo tư tưởng Hồ Chí Minh là gì?", "lockOrder": false, "opts": [{"letter": "A", "text": "Tập trung mua vũ khí nước ngoài.", "correct": false}, {"letter": "B", "text": "Vừa kháng chiến, vừa kiến quốc, tăng gia sản xuất, tự túc tự cường.", "correct": true}, {"letter": "C", "text": "Ngừng hoàn toàn sản xuất để tập trung chiến đấu.", "correct": false}, {"letter": "D", "text": "Đầu tư toàn bộ ngân sách vào công nghiệp nặng.", "correct": false}]}, {"id": 32, "q": "Mục tiêu kháng chiến về \"Văn hóa\" trong chiến tranh nhân dân là gì?", "lockOrder": false, "opts": [{"letter": "A", "text": "Tiếp thu toàn bộ văn hóa của nước đi xâm lược.", "correct": false}, {"letter": "B", "text": "Chỉ phát triển văn hóa ở vùng hậu phương.", "correct": false}, {"letter": "C", "text": "Cấm đoán các hoạt động nghệ thuật giải trí.", "correct": false}, {"letter": "D", "text": "Xây dựng đời sống văn hóa mới, xóa mù chữ, đập tan văn hóa nô dịch của địch.", "correct": true}]}, {"id": 33, "q": "Theo Hồ Chí Minh, mặt trận ngoại giao trong chiến tranh có vai trò gì?", "lockOrder": false, "opts": [{"letter": "A", "text": "Quyết định thay thế cho mặt trận quân sự.", "correct": false}, {"letter": "B", "text": "Chỉ dùng để thương lượng đầu hàng đối phương.", "correct": false}, {"letter": "C", "text": "Không có vai trò quan trọng trong chiến tranh nhân dân.", "correct": false}, {"letter": "D", "text": "Phối hợp, phát huy kết quả quân sự, tranh thủ sự đồng tình, ủng hộ của nhân dân thế giới.", "correct": true}]}, {"id": 34, "q": "Để huy động sức mạnh tổng hợp của toàn dân, Hồ Chí Minh đã thành lập tổ chức mặt trận nào năm 1941?", "lockOrder": false, "opts": [{"letter": "A", "text": "Mặt trận Tổ quốc Việt Nam.", "correct": false}, {"letter": "B", "text": "Mặt trận Việt Minh (Việt Nam Độc lập Đồng minh).", "correct": true}, {"letter": "C", "text": "Mặt trận Liên Việt.", "correct": false}, {"letter": "D", "text": "Mặt trận Dân tộc Giải phóng miền Nam.", "correct": false}]}, {"id": 35, "q": "Điền từ vào chỗ trống trong Lời kêu gọi toàn quốc kháng chiến: \"Ai có súng dùng súng, Ai có gươm dùng gươm, không có súng gươm thì dùng..., ..., ai cũng phải ra sức chống thực dân Pháp cứu nước\".", "lockOrder": false, "opts": [{"letter": "A", "text": "Dao, búa.", "correct": false}, {"letter": "B", "text": "Cuốc, thuổng, gậy gộc.", "correct": true}, {"letter": "C", "text": "Giáo, mác.", "correct": false}, {"letter": "D", "text": "Gạch, đá.", "correct": false}]}, {"id": 36, "q": "Tư tưởng \"Tự lực cánh sinh\" có phủ nhận sự viện trợ quốc tế không?", "lockOrder": false, "opts": [{"letter": "A", "text": "Có, hoàn toàn cô lập để tự phát triển.", "correct": false}, {"letter": "B", "text": "Không, lấy nguồn lực trong nước làm cốt lõi, đồng thời rất coi trọng và tranh thủ sự giúp đỡ quốc tế.", "correct": true}, {"letter": "C", "text": "Có, vì viện trợ quốc tế sẽ làm mất độc lập tự chủ.", "correct": false}, {"letter": "D", "text": "Không, phụ thuộc hoàn toàn vào viện trợ của phe xã hội chủ nghĩa.", "correct": false}]}, {"id": 37, "q": "Trong cuộc kháng chiến chống Mỹ, Hồ Chí Minh đưa ra chân lý lịch sử nào có giá trị trường tồn về độc lập dân tộc?", "lockOrder": false, "opts": [{"letter": "A", "text": "Không có gì quý hơn độc lập, tự do.", "correct": true}, {"letter": "B", "text": "Nước Việt Nam là một, dân tộc Việt Nam là một.", "correct": false}, {"letter": "C", "text": "Sông có thể cạn, núi có thể mòn, song chân lý đó không bao giờ thay đổi.", "correct": false}, {"letter": "D", "text": "Quyền lợi giải phóng dân tộc đặt cao hơn hết thảy.", "correct": false}]}, {"id": 38, "q": "Theo tư tưởng Hồ Chí Minh, Quân đội nhân dân Việt Nam từ nhân dân mà ra, nghĩa là gì?", "lockOrder": false, "opts": [{"letter": "A", "text": "Con em của các giai tầng nhân dân lao động hợp thành, chiến đấu vì lợi ích của nhân dân.", "correct": true}, {"letter": "B", "text": "Quân đội chỉ hoạt động ở nông thôn.", "correct": false}, {"letter": "C", "text": "Quân đội do nhân dân tự đóng góp kinh phí nuôi dưỡng hoàn toàn không có ngân sách nhà nước.", "correct": false}, {"letter": "D", "text": "Người dân ai thích thì vào quân đội, tự do ra vào.", "correct": false}]}, {"id": 39, "q": "Bản chất cách mạng của Quân đội nhân dân Việt Nam được quy định bởi yếu tố nào đầu tiên?", "lockOrder": false, "opts": [{"letter": "A", "text": "Số lượng vũ khí hiện đại được trang bị.", "correct": false}, {"letter": "B", "text": "Sự lãnh đạo tuyệt đối, trực tiếp về mọi mặt của Đảng Cộng sản Việt Nam.", "correct": true}, {"letter": "C", "text": "Thể lực và tầm vóc của người chiến sĩ.", "correct": false}, {"letter": "D", "text": "Kỷ luật nghiêm minh tự giác.", "correct": false}]}, {"id": 40, "q": "Trong ba thứ quân, lực lượng nào đóng vai trò nòng cốt để cơ động tác chiến trên các địa bàn chiến lược quan trọng?", "lockOrder": false, "opts": [{"letter": "A", "text": "Dân quân tự vệ.", "correct": false}, {"letter": "B", "text": "Bộ đội địa phương.", "correct": false}, {"letter": "C", "text": "Bộ đội chủ lực.", "correct": true}, {"letter": "D", "text": "Lực lượng biên phòng.", "correct": false}]}, {"id": 41, "q": "Lực lượng nào được Hồ Chí Minh ví như \"bức tường thành vững chắc của Tổ quốc, đòi hỏi phải phát triển rộng khắp\"?", "lockOrder": false, "opts": [{"letter": "A", "text": "Bộ đội chủ lực.", "correct": false}, {"letter": "B", "text": "Bộ đội địa phương.", "correct": false}, {"letter": "C", "text": "Dân quân tự vệ.", "correct": true}, {"letter": "D", "text": "Lực lượng tình báo.", "correct": false}]}, {"id": 42, "q": "Theo Hồ Chí Minh, để xây dựng quân đội mạnh, yếu tố nào phải được xây dựng làm cơ sở, nền tảng?", "lockOrder": false, "opts": [{"letter": "A", "text": "Xây dựng về chính trị, tư tưởng.", "correct": true}, {"letter": "B", "text": "Huấn luyện kỹ thuật bắn súng.", "correct": false}, {"letter": "C", "text": "Rèn luyện thể lực nâng cao sức bền.", "correct": false}, {"letter": "D", "text": "Trang bị phương tiện cơ giới hiện đại.", "correct": false}]}, {"id": 43, "q": "Mối quan hệ giữa quân đội và nhân dân được Hồ Chí Minh ví như mối quan hệ nào?", "lockOrder": false, "opts": [{"letter": "A", "text": "Mối quan hệ giữa cá với nước.", "correct": true}, {"letter": "B", "text": "Mối quan hệ giữa chủ và thợ.", "correct": false}, {"letter": "C", "text": "Mối quan hệ giữa thầy và trò.", "correct": false}, {"letter": "D", "text": "Mối quan hệ mang tính chất hành chính.", "correct": false}]}, {"id": 44, "q": "Sĩ quan quân đội theo tư tưởng Hồ Chí Minh phải đối xử với chiến sĩ như thế nào?", "lockOrder": false, "opts": [{"letter": "A", "text": "Phải khắc nghiệt, áp đặt mệnh lệnh tuyệt đối bằng bạo lực.", "correct": false}, {"letter": "B", "text": "Phải thương yêu, quý mến chiến sĩ như ruột thịt, coi trọng dân chủ.", "correct": true}, {"letter": "C", "text": "Giữ khoảng cách xa xôi để bảo đảm uy nghiêm.", "correct": false}, {"letter": "D", "text": "Phớt lờ đời sống tinh thần của chiến sĩ.", "correct": false}]}, {"id": 45, "q": "Kỷ luật của Quân đội nhân dân Việt Nam theo tư tưởng Hồ Chí Minh là loại kỷ luật gì?", "lockOrder": false, "opts": [{"letter": "A", "text": "Kỷ luật tự giác, nghiêm minh.", "correct": true}, {"letter": "B", "text": "Kỷ luật sắt, cưỡng bức độc đoán.", "correct": false}, {"letter": "C", "text": "Kỷ luật lỏng lẻo, tùy nghi di tản.", "correct": false}, {"letter": "D", "text": "Kỷ luật dựa trên tiền thưởng vật chất.", "correct": false}]}, {"id": 46, "q": "Theo Hồ Chí Minh: \"Đội quân sản xuất\" - một trong 3 chức năng của quân đội ta thể hiện điều gì?", "lockOrder": false, "opts": [{"letter": "A", "text": "Quân đội chỉ lo làm kinh tế kiếm tiền.", "correct": false}, {"letter": "B", "text": "Quân đội tham gia lao động, tăng gia sản xuất, góp phần giảm bớt đóng góp của dân và xây dựng đất nước.", "correct": true}, {"letter": "C", "text": "Quân đội thay thế hoàn toàn vai trò của ngành nông nghiệp.", "correct": false}, {"letter": "D", "text": "Quân đội không cần luyện tập chiến đấu, chỉ cần sản xuất giỏi.", "correct": false}]}, {"id": 47, "q": "Hồ Chí Minh căn dặn: \"Trong quân đội, nhiệm vụ của người tướng là phải...\"", "lockOrder": false, "opts": [{"letter": "A", "text": "Trí, Dũng, Nhân, Tín, Liêm, Trung.", "correct": true}, {"letter": "B", "text": "Cần, Kiệm, Liêm, Chính.", "correct": false}, {"letter": "C", "text": "Nhân, Nghĩa, Lễ, Trí, Tín.", "correct": false}, {"letter": "D", "text": "Kiên quyết, táo bạo, nhanh chóng.", "correct": false}]}, {"id": 48, "q": "Tư tưởng chỉ đạo tác chiến xuyên suốt của nghệ thuật quân sự Hồ Chí Minh là gì?", "lockOrder": false, "opts": [{"letter": "A", "text": "Tư tưởng phòng ngự chủ động.", "correct": true}, {"letter": "B", "text": "Tư tưởng tích cực tiến công, chủ động tiêu diệt địch.", "correct": true}, {"letter": "C", "text": "Tư tưởng vừa đánh vừa rút lui vô điều kiện.", "correct": false}, {"letter": "D", "text": "Tư tưởng thỏa hiệp khi gặp khó khăn.", "correct": false}]}, {"id": 49, "q": "Theo Hồ Chí Minh: Nghệ thuật kết hợp các lực lượng trong chiến tranh nhân dân Việt Nam là gì?", "lockOrder": false, "opts": [{"letter": "A", "text": "Kết hợp lực lượng quân sự với lực lượng chính trị, quần chúng nổi dậy.", "correct": true}, {"letter": "B", "text": "Chỉ sử dụng lực lượng tình báo tinh nhuệ.", "correct": false}, {"letter": "C", "text": "Dựa vào lính đánh thuê nước ngoài.", "correct": false}, {"letter": "D", "text": "Cô lập hoàn toàn lực lượng quần chúng khỏi chiến trường.", "correct": false}]}, {"id": 50, "q": "Theo Hồ Chí Minh: Phương châm tác chiến \"Đánh chắc tiến chắc\" được thay đổi từ phương châm nào trong Chiến dịch Điện Biên Phủ?", "lockOrder": false, "opts": [{"letter": "A", "text": "Đánh nhanh thắng nhanh.", "correct": true}, {"letter": "B", "text": "Chậm mà chắc.", "correct": false}, {"letter": "C", "text": "Đánh úp bất ngờ.", "correct": false}, {"letter": "D", "text": "Vừa đánh vừa đàm phán.", "correct": false}]}, {"id": 51, "q": "Để đánh thắng kẻ thù có tiềm lực kinh tế, quân sự lớn mạnh hơn nhiều lần, nghệ thuật quân sự Hồ Chí Minh chủ trương:", "lockOrder": false, "opts": [{"letter": "A", "text": "Đối đầu trực diện dàn trận quy mô lớn ngay từ đầu.", "correct": false}, {"letter": "B", "text": "Tránh chỗ mạnh, đánh chỗ yếu, tìm nơi sơ hở của địch mà đánh.", "correct": true}, {"letter": "C", "text": "Chờ đợi địch tự suy yếu rồi mới tấn công.", "correct": false}, {"letter": "D", "text": "Kêu gọi đầu hàng để bảo toàn lực lượng.", "correct": false}]}, {"id": 52, "q": "Theo Hồ Chí Minh: Cách đánh nào sau đây thể hiện độc đáo mang tính đặc sản của chiến tranh nhân dân Việt Nam?", "lockOrder": false, "opts": [{"letter": "A", "text": "Đánh bom rải thảm.", "correct": false}, {"letter": "B", "text": "Sử dụng tên lửa tầm xa quy mô lớn.", "correct": false}, {"letter": "C", "text": "Chiến tranh chớp nhoáng.", "correct": false}, {"letter": "D", "text": "Đánh du kích, toàn dân bám thắt lưng địch mà đánh.", "correct": true}]}, {"id": 53, "q": "Hồ Chí Minh chỉ rõ: \"Lực lượng chính trị và lực lượng quân sự như hai cái cánh của một con chim\". Điều này nhấn mạnh điều gì?", "lockOrder": false, "opts": [{"letter": "A", "text": "Lực lượng quân sự quan trọng hơn lực lượng chính trị.", "correct": false}, {"letter": "B", "text": "Lực lượng chính trị chỉ để làm cảnh.", "correct": false}, {"letter": "C", "text": "Sự kết hợp chặt chẽ, không thể tách rời giữa đấu tranh chính trị và đấu tranh vũ trang.", "correct": true}, {"letter": "D", "text": "Hai lực lượng này triệt tiêu lẫn nhau.", "correct": false}]}, {"id": 54, "q": "Trong kháng chiến chống Mỹ, việc xây dựng tuyến đường nào là thành công xuất sắc về mặt nghệ thuật chiến lược đường lối của Đảng và Hồ Chí Minh?", "lockOrder": false, "opts": [{"letter": "A", "text": "Đường Quốc lộ 1.", "correct": false}, {"letter": "B", "text": "Đường sắt Bắc Nam.", "correct": false}, {"letter": "C", "text": "Đường Trường Sơn (Đường mòn Hồ Chí Minh).", "correct": true}, {"letter": "D", "text": "Đường 9 Nam Lào.", "correct": false}]}, {"id": 55, "q": "Nghệ thuật quân sự Hồ Chí Minh coi trọng việc tạo \"Thời cơ\". Thời cơ chiến lược trong chiến dịch Điện Biên Phủ xuất hiện khi nào?", "lockOrder": false, "opts": [{"letter": "A", "text": "Địch vừa nhảy dù xuống Điện Biên Phủ xây dựng tập đoàn cứ điểm sơ hở.", "correct": true}, {"letter": "B", "text": "Địch đã củng cố công sự vững chắc toàn diện.", "correct": false}, {"letter": "C", "text": "Địch rút lui khỏi Điện Biên Phủ.", "correct": false}, {"letter": "D", "text": "Khi mùa mưa bắt đầu kéo dài.", "correct": false}]}, {"id": 56, "q": "Để chuyển hóa từ thế yếu thành thế mạnh, Hồ Chí Minh chủ trương dùng lối đánh nào để tiêu hao sinh lực địch rộng khắp?", "lockOrder": false, "opts": [{"letter": "A", "text": "Tác chiến trận địa quy mô lớn.", "correct": false}, {"letter": "B", "text": "Chiến tranh du kích phối hợp với chiến tranh chính quy.", "correct": true}, {"letter": "C", "text": "Đánh bom tự sát.", "correct": false}, {"letter": "D", "text": "Phong tỏa kinh tế vùng biên.", "correct": false}]}, {"id": 57, "q": "Theo Hồ Chí Minh: Khái niệm \"Vây điểm, diệt viện\" trong nghệ thuật chiến dịch nghĩa là gì?", "lockOrder": false, "opts": [{"letter": "A", "text": "Bao vây một điểm nhỏ rồi rút lui.", "correct": false}, {"letter": "B", "text": "Vây một cứ điểm để dụ lực lượng viện binh của địch đến rồi tập trung tiêu diệt viện binh.", "correct": true}, {"letter": "C", "text": "Chỉ tập trung tiêu diệt cứ điểm cố định không quan tâm viện binh.", "correct": false}, {"letter": "D", "text": "Bỏ qua cứ điểm đi đánh căn cứ hậu phương của địch.", "correct": false}]}, {"id": 58, "q": "Theo Hồ Chí Minh, công tác chính trị trong quân đội có tầm quan trọng như thế nào?", "lockOrder": false, "opts": [{"letter": "A", "text": "Là linh hồn của quân đội cách mạng.", "correct": true}, {"letter": "B", "text": "Là công tác phụ, có cũng được không có cũng được.", "correct": false}, {"letter": "C", "text": "Chỉ dành cho những lúc không chiến đấu.", "correct": false}, {"letter": "D", "text": "Là công cụ để kiểm soát hành chính quân nhân.", "correct": false}]}, {"id": 59, "q": "Điền từ vào chỗ trống theo tư tưởng Hồ Chí Minh: “Quân sự mà không có... như cây không có gốc, vô dụng lại có hại”.", "lockOrder": false, "opts": [{"letter": "A", "text": "Vũ khí hiện đại.", "correct": false}, {"letter": "B", "text": "Thể lực giỏi.", "correct": false}, {"letter": "C", "text": "Kỷ luật hành chính.", "correct": false}, {"letter": "D", "text": "Chính trị.", "correct": true}]}, {"id": 60, "q": "Hồ Chí Minh yêu cầu người cán bộ sĩ quan quân đội phải có phong cách làm việc như thế nào đối với cấp dưới?", "lockOrder": false, "opts": [{"letter": "A", "text": "Sâu sát thực tế, “gần chiến sĩ, hiểu chiến sĩ”, gương mẫu đi đầu.", "correct": true}, {"letter": "B", "text": "Quan liêu, hách dịch, xa rời quần chúng.", "correct": false}, {"letter": "C", "text": "Chỉ ra lệnh bằng văn bản từ phòng làm việc.", "correct": false}, {"letter": "D", "text": "Giao phó toàn bộ công việc cho cấp dưới.", "correct": false}]}, {"id": 61, "q": "Nội dung cốt lõi của công tác giáo dục chính trị trong quân đội theo Hồ Chí Minh là giáo dục điều gì?", "lockOrder": false, "opts": [{"letter": "A", "text": "Chủ nghĩa yêu nước, mục tiêu lý tưởng độc lập dân tộc và chủ nghĩa xã hội.", "correct": true}, {"letter": "B", "text": "Lý thuyết quân sự phương Tây.", "correct": false}, {"letter": "C", "text": "Chủ nghĩa Mác - Lênin.", "correct": true}, {"letter": "D", "text": "Kỹ năng kinh doanh.", "correct": false}]}, {"id": 62, "q": "Để nâng cao năng lực lãnh đạo của chi bộ trong quân đội, Hồ Chí Minh nhấn mạnh chế độ tự phê bình và phê bình phải thực hiện như thế nào?", "lockOrder": false, "opts": [{"letter": "A", "text": "Làm chiếu lệ, qua loa cho xong chuyện.", "correct": false}, {"letter": "B", "text": "Thường xuyên, nghiêm túc, thẳng thắn trên tinh thần đồng chí thương yêu lẫn nhau.", "correct": true}, {"letter": "C", "text": "Chỉ dùng để vạch lá tìm sâu, trừng trị cấp dưới.", "correct": false}, {"letter": "D", "text": "Giấu kín khuyết điểm không cho ai biết.", "correct": false}]}, {"id": 63, "q": "Phong trào thi đua nào được Hồ Chí Minh phát động trong quân đội thời kỳ kháng chiến chống Pháp nhằm nâng cao hiệu suất chiến đấu?", "lockOrder": false, "opts": [{"letter": "A", "text": "Thi đua “Giết giặc lập công”.", "correct": true}, {"letter": "B", "text": "Thi đua làm kinh tế giỏi.", "correct": false}, {"letter": "C", "text": "Thi đua học tiếng nước ngoài.", "correct": false}, {"letter": "D", "text": "Thi đua xây dựng doanh trại chính quy.", "correct": false}]}, {"id": 64, "q": "Đối với thương binh, bệnh binh và gia đình liệt sĩ, Hồ Chí Minh căn dặn quân đội và nhân dân phải làm gì?", "lockOrder": false, "opts": [{"letter": "A", "text": "Xem đó là việc riêng của mỗi gia đình.", "correct": false}, {"letter": "B", "text": "Thể hiện đạo lý “Uống nước nhớ nguồn”, hết lòng chăm sóc, biết ơn và đền ơn đáp nghĩa.", "correct": true}, {"letter": "C", "text": "Chỉ cần trợ cấp bằng văn bản không cần hành động thực tế.", "correct": false}, {"letter": "D", "text": "Phớt lờ sau khi chiến tranh kết thúc.", "correct": false}]}, {"id": 65, "q": "Sức mạnh chiến đấu tổng hợp của quân đội theo tư tưởng Hồ Chí Minh là sự kết hợp của những yếu tố nào?", "lockOrder": false, "opts": [{"letter": "A", "text": "Bản lĩnh chính trị vững vàng, trình độ kỹ chiến thuật giỏi, kỷ luật nghiêm và trang bị phù hợp.", "correct": true}, {"letter": "B", "text": "Chỉ cần số lượng quân số thật đông.", "correct": false}, {"letter": "C", "text": "Chỉ cần có vũ khí tối tân nhất.", "correct": false}, {"letter": "D", "text": "Chỉ cần có địa hình thuận lợi.", "correct": false}]}, {"id": 66, "q": "Ngày 22/12/1944, tại Tổng bộ Cao Bằng, Đội Việt Nam Tuyên truyền Giải phóng quân thành lập gồm bao nhiêu chiến sĩ?", "lockOrder": false, "opts": [{"letter": "A", "text": "30 chiến sĩ.", "correct": false}, {"letter": "B", "text": "34 chiến sĩ.", "correct": true}, {"letter": "C", "text": "40 chiến sĩ.", "correct": false}, {"letter": "D", "text": "50 chiến sĩ.", "correct": false}]}, {"id": 67, "q": "Ai là người được Chủ tịch Hồ Chí Minh tin tưởng trao quyền Tổng tư lệnh và phong quân hàm Đại tướng đầu tiên của Quân đội nhân dân Việt Nam vào năm 1948?", "lockOrder": false, "opts": [{"letter": "A", "text": "Nguyễn Chí Thanh.", "correct": false}, {"letter": "B", "text": "Trần Đại Nghĩa.", "correct": false}, {"letter": "C", "text": "Văn Tiến Dũng.", "correct": false}, {"letter": "D", "text": "Võ Nguyên Giáp.", "correct": true}]}, {"id": 68, "q": "Trong chỉ đạo thành lập Đội VNTTGPQ, Hồ Chí Minh viết: \"Tên của nó là Việt Nam Tuyên truyền Giải phóng quân, nghĩa là... \"?", "lockOrder": false, "opts": [{"letter": "A", "text": "Hoạt động bí mật hoàn toàn.", "correct": false}, {"letter": "B", "text": "Chỉ làm công tác tuyên truyền, không tác chiến.", "correct": false}, {"letter": "C", "text": "Chính trị trọng hơn quân sự.", "correct": true}, {"letter": "D", "text": "Quân sự trọng hơn chính trị", "correct": false}]}, {"id": 69, "q": "Chỉ thị thành lập Đội Việt Nam tuyên truyền giải phóng quân của Hồ Chí Minh xác định lối đánh của đội là gì?", "lockOrder": false, "opts": [{"letter": "A", "text": "Đánh trực diện vào căn cứ trung tâm của địch.", "correct": false}, {"letter": "B", "text": "Sử dụng pháo binh quy mô lớn ngay trận đầu.", "correct": false}, {"letter": "C", "text": "Lối đánh du kích, \"lai vô ảnh, khứ vô tung\", bí mật, nhanh chóng, bất ngờ.", "correct": true}, {"letter": "D", "text": "Tổ chức phòng ngự trận địa cố định.", "correct": false}]}, {"id": 70, "q": "Hai trận đánh đầu tiên thắng lợi mang tính chất mở màn của Đội Việt Nam tuyên truyền giải phóng quân theo đúng tư tưởng chỉ đạo \"trận đầu phải thắng\" của Hồ Chí Minh là trận nào?", "lockOrder": false, "opts": [{"letter": "A", "text": "Điện Biên Phủ", "correct": false}, {"letter": "B", "text": "Nghĩa Lộ và Hòa Bình", "correct": false}, {"letter": "C", "text": "Đông Khê và Thất Khê.", "correct": false}, {"letter": "D", "text": "Phai Khắt và Nà Ngần.", "correct": true}]}, {"id": 71, "q": "Khái niệm \"Hậu phương chiến tranh\" theo tư tưởng Hồ Chí Minh là", "lockOrder": false, "opts": [{"letter": "A", "text": "Chỉ là nơi trú ẩn an toàn cho cán bộ cao cấp.", "correct": false}, {"letter": "B", "text": "Nơi cung cấp sức người, sức của cho tiền tuyến.", "correct": true}, {"letter": "C", "text": "Là yếu tố thường xuyên quyết định thắng bại của chiến tranh.", "correct": true}, {"letter": "D", "text": "Nơi không chịu bất kỳ tác động nào của bom đạn đối phương", "correct": false}]}, {"id": 72, "q": "Mối quan hệ giữa \"Hậu phương\" và \"Tiền tuyến\" được Hồ Chí Minh giải quyết theo phương châm:", "lockOrder": false, "opts": [{"letter": "A", "text": "Hậu phương phục vụ tiền tuyến, tiền tuyến bảo vệ hậu phương, hai nơi thống nhất ý chí.", "correct": true}, {"letter": "B", "text": "Chỉ phát triển tiền tuyến, bỏ mặc hậu phương suy yếu.", "correct": false}, {"letter": "C", "text": "Hậu phương giữ lại mọi của cải tốt nhất không gửi ra tiền tuyến.", "correct": false}, {"letter": "D", "text": "Tiền tuyến tự túc hoàn toàn không phiền đến hậu phương.", "correct": false}]}, {"id": 73, "q": "Theo Hồ Chí Minh: Nguyên tắc \"Tập trung dân chủ\" trong sinh hoạt Đảng tại các đơn vị quân đội có ý nghĩa gì?", "lockOrder": false, "opts": [{"letter": "A", "text": "Phát huy trí tuệ tập thể, dân chủ bàn biện pháp thực hiện nhưng khi đã thành nghị quyết thì “mệnh lệnh người chỉ huy là tuyệt đối”.", "correct": true}, {"letter": "B", "text": "Mọi việc tác chiến trên Chiến trường đều dừng lại bỏ phiếu bầu chọn phương án công khai.", "correct": false}, {"letter": "C", "text": "Cấp dưới có quyền không chấp hành mệnh lệnh cấp trên nếu thấy không thích.", "correct": false}, {"letter": "D", "text": "Người chỉ huy độc đoán không cần nghe ý kiến của tập thể Đảng ủy.", "correct": false}]}, {"id": 74, "q": "Hồ Chí Minh căn dặn người chiến sĩ trinh sát quân đội phải có phẩm chất gì nổi bật?", "lockOrder": false, "opts": [{"letter": "A", "text": "Bí mật, mưu trí, dũng cảm \"đi không dấu, nấu không khói, nói không tiếng\"", "correct": true}, {"letter": "B", "text": "Chỉ hành động khi có lực lượng đông đảo đi kèm", "correct": false}, {"letter": "C", "text": "Sợ hãi né tránh nguy hiểm.", "correct": false}, {"letter": "D", "text": "Khoe khoang thành tích để uy hiếp địch.", "correct": false}]}, {"id": 75, "q": "Tư tưởng \"Đoàn kết quốc tế\" của Hồ Chí Minh trong quân sự đã giúp tạo ra lực lượng nào phối hợp với ta trên chiến trường Đông Dương?", "lockOrder": false, "opts": [{"letter": "A", "text": "Liên minh chiến đấu 3 nước Đông Dương (Việt Nam - Lào - Campuchia).", "correct": true}, {"letter": "B", "text": "Quân đội đồng minh Đông Nam Á.", "correct": false}, {"letter": "C", "text": "Lực lượng gìn giữ hòa bình Liên Hợp quốc.", "correct": false}, {"letter": "D", "text": "Khối quân sự NATO.", "correct": false}]}, {"id": 76, "q": "Khi đối xử với tù binh, hàng binh địch bị bắt trong chiến dịch, Hồ Chí Minh chủ trương:", "lockOrder": false, "opts": [{"letter": "A", "text": "Giam giữ khắc nghiệt, tra khảo để khai thác triệt để tin tức quân sự.", "correct": false}, {"letter": "B", "text": "Trừng phạt nghiêm khắc nhằm trả thù và răn đe tinh thần quân địch.", "correct": false}, {"letter": "C", "text": "Thực hiện chính sách khoan hồng, nhân đạo, đối đãi tử tế với tù binh, hàng binh.", "correct": true}, {"letter": "D", "text": "Giữ lại làm con tin để gây sức ép đòi đối phương bồi thường chiến phí.", "correct": false}]}, {"id": 77, "q": "Theo Hồ Chí Minh, muốn xây dựng một quốc gia có nền độc lập thật sự thì phải đi đôi với xây dựng tiềm lực nào?", "lockOrder": false, "opts": [{"letter": "A", "text": "Tiềm lực vũ khí hạt nhân răn đe.", "correct": false}, {"letter": "B", "text": "Tiềm lực quốc phòng.", "correct": true}, {"letter": "C", "text": "Tiềm lực quân đội đánh thuê chuyên nghiệp.", "correct": false}, {"letter": "D", "text": "Tiềm lực liên minh quân sự nước ngoài.", "correct": false}]}, {"id": 78, "q": "Người chỉ huy quân sự cách mạng theo tư tưởng Hồ Chí Minh phải khắc phục triệt để bệnh nào sau đây?", "lockOrder": false, "opts": [{"letter": "A", "text": "Bệnh quá coi trọng công tác giáo dục chính trị, tư tưởng.", "correct": false}, {"letter": "B", "text": "Bệnh quá thận trọng khi điều tra, nghiên cứu tình hình địch.", "correct": false}, {"letter": "C", "text": "Bệnh câu nệ vào kỷ luật tự giác và dân chủ nội bộ.", "correct": false}, {"letter": "D", "text": "Bệnh chủ quan, khinh địch.", "correct": true}]}, {"id": 79, "q": "Nghệ thuật quân sự theo tư tưởng Hồ Chí Minh bao gồm những nội dung nào?", "lockOrder": false, "opts": [{"letter": "A", "text": "Nắm vững tư tưởng chiến lược tiến công, phải giành và giữ quyền chủ động.", "correct": true}, {"letter": "B", "text": "Chủ động đánh vào lòng người đối phương, kết hợp tác chiến với địch vận", "correct": true}, {"letter": "C", "text": "Tạo lực, tạo thế, tạo thời cơ và dùng mưu.", "correct": true}, {"letter": "D", "text": "Nghệ thuật phát huy sức mạnh tổng hợp.", "correct": true}, {"letter": "E", "text": "Khởi đầu và kết thúc chiến tranh đúng lúc.", "correct": true}]}, {"id": 80, "q": "Theo tư tưởng Hồ Chí Minh, nguyên tắc của cách đánh du kích là:", "lockOrder": false, "opts": [{"letter": "A", "text": "Bao giờ cũng giữ thế công.", "correct": true}, {"letter": "B", "text": "Hết sức nhanh chóng.", "correct": true}, {"letter": "C", "text": "Phải có kế hoạch thích hợp và chu đáo.", "correct": true}, {"letter": "D", "text": "Giữ quyền chủ động.", "correct": true}]}];
+const STORAGE = 'quiz_wrong_v1_tu-tuong-ho-chi-minh-ve-quan-su-80cau';
+const META_STORAGE = 'quiz_meta_v3_tu-tuong-ho-chi-minh-ve-quan-su-80cau';
+const BANK_BY_ID = new Map(BANK.map(q => [q.id, q]));
+
+let learner = '', wrongData = {}, metaData = {last:'', names:{}}, session = null, lastConfig = null, currentFilter = 'all';
+
+const $ = id => document.getElementById(id);
+
+function loadStore(){
+  try{ wrongData = JSON.parse(localStorage.getItem(STORAGE) || '{}') || {}; }catch(e){ wrongData = {}; }
+  try{ metaData = JSON.parse(localStorage.getItem(META_STORAGE) || '{"last":"","names":{}}') || {last:'',names:{}}; }catch(e){ metaData = {last:'',names:{}}; }
+  if(!metaData.names) metaData.names = {};
+  let changed = false;
+  Object.keys(wrongData).forEach(k => {
+    if(Array.isArray(wrongData[k])){
+      const clean = wrongData[k].filter(id => BANK_BY_ID.has(id));
+      if(clean.length !== wrongData[k].length){ wrongData[k] = clean; changed = true; }
+    }else{
+      wrongData[k] = []; changed = true;
+    }
+  });
+  if(changed) saveStore();
+}
+
+function saveStore(){
+  try{
+    localStorage.setItem(STORAGE, JSON.stringify(wrongData));
+    localStorage.setItem(META_STORAGE, JSON.stringify(metaData));
+  }catch(e){}
+}
+
+function keyName(name){ return (name || learner).trim().toLocaleLowerCase('vi'); }
+
+function renderRecentLearners(){
+  loadStore();
+  const keys = Object.keys(wrongData);
+  const chipsEl = $('recentChips');
+  const boxEl = $('recentBox');
+  if(!chipsEl || !boxEl) return;
+  chipsEl.innerHTML = '';
+  if(!keys.length){ boxEl.classList.add('hidden'); return; }
+  boxEl.classList.remove('hidden');
+  keys.slice(0, 6).forEach(k => {
+    const display = metaData.names[k] || k;
+    const count = (wrongData[k] || []).length;
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'chip';
+    btn.textContent = display + (count ? ' (' + count + ' câu sai)' : '');
+    btn.addEventListener('click', () => { $('learner').value = display; enterApp(); });
+    chipsEl.appendChild(btn);
+  });
+  if(metaData.last && !$('learner').value.trim()){
+    $('learner').value = metaData.last;
+  }
+}
+
+function enterApp(){
+  const v = $('learner').value.trim();
+  if(!v){ alert('Vui lòng nhập họ tên trước khi bắt đầu.'); $('learner').focus(); return; }
+  learner = v;
+  loadStore();
+  const k = keyName();
+  if(!wrongData[k]) wrongData[k] = [];
+  metaData.last = learner;
+  metaData.names[k] = learner;
+  saveStore();
+  $('loginPanel').classList.add('hidden');
+  $('dashboard').classList.remove('hidden');
+  $('welcome').textContent = 'Xin chào, ' + learner;
+  renderDashboard();
+  showOnly('home');
+}
+
+function switchLearner(){
+  $('dashboard').classList.add('hidden');
+  $('loginPanel').classList.remove('hidden');
+  $('learner').value = '';
+  renderRecentLearners();
+  $('learner').focus();
+}
+
+function showOnly(which){
+  ['home','quiz','results'].forEach(x => $(x).classList.toggle('hidden', x !== which));
+  window.scrollTo({top:0, behavior:'smooth'});
+}
+
+function splitEven(arr, n){
+  const out = [];
+  if(!arr.length || n <= 0) return out;
+  const parts = Math.min(n, arr.length);
+  for(let i = 0; i < parts; i++){
+    const a = Math.floor(i * arr.length / parts);
+    const b = Math.floor((i + 1) * arr.length / parts);
+    if(b > a) out.push(arr.slice(a, b));
+  }
+  return out;
+}
+
+function makeParts(){
+  const singles = BANK.filter(q => q.opts.filter(o => o.correct).length === 1);
+  const multis = BANK.filter(q => q.opts.filter(o => o.correct).length > 1);
+  let groups = [];
+  if(singles.length && multis.length){
+    if(singles.length === 1 && multis.length >= 3){
+      groups = [singles, ...splitEven(multis, 3)];
+    }else if(multis.length === 1 && singles.length >= 3){
+      groups = [...splitEven(singles, 3), multis];
+    }else{
+      groups = [...splitEven(singles, 2), ...splitEven(multis, 2)];
+    }
+  }else if(singles.length){
+    groups = splitEven(singles, 4);
+  }else{
+    groups = splitEven(multis, 4);
+  }
+  return groups.map((g, i) => {
+    const allSingle = g.every(q => q.opts.filter(o => o.correct).length === 1);
+    const allMulti = g.every(q => q.opts.filter(o => o.correct).length > 1);
+    return {
+      name: 'Phần ' + (i + 1),
+      badge: allSingle ? '1 đáp án' : (allMulti ? 'Nhiều đáp án' : 'Ôn tập'),
+      desc: g.length + ' câu · ' + (allSingle ? 'Nhóm 1 đáp án đúng · Có kiểm tra ngay' : (allMulti ? 'Nhóm nhiều đáp án đúng · Có kiểm tra ngay' : 'Ôn tập tổng hợp')),
+      ids: g.map(q => q.id)
+    };
+  });
+}
+
+function renderDashboard(){
+  const parts = makeParts();
+  const el = $('parts');
+  el.innerHTML = '';
+  parts.forEach((p, i) => {
+    const d = document.createElement('div');
+    d.className = 'part';
+    const head = document.createElement('div');
+    head.className = 'part-head';
+    const st = document.createElement('strong'); st.textContent = p.name;
+    const bg = document.createElement('span'); bg.className = 'part-badge'; bg.textContent = p.badge;
+    head.append(st, bg);
+    const sm = document.createElement('small'); sm.textContent = p.desc;
+    const bt = document.createElement('button'); bt.type = 'button'; bt.textContent = 'Vào ôn tập';
+    bt.addEventListener('click', () => startPart(i));
+    d.append(head, sm, bt);
+    el.appendChild(d);
+  });
+
+  const nextNo = parts.length + 1;
+  const randomCount = Math.min(40, BANK.length);
+  const examConfigs = [
+    {
+      name: 'Phần ' + nextNo,
+      badge: 'Thi tổng hợp',
+      desc: 'Sát hạch toàn bộ ' + BANK.length + ' câu · Đảo câu & đáp án · Ẩn gợi ý',
+      fn: () => startAll(nextNo)
+    },
+    {
+      name: 'Phần ' + (nextNo + 1),
+      badge: 'Thi thử ' + randomCount + ' câu',
+      desc: 'Rút ngẫu nhiên ' + randomCount + ' câu từ ' + BANK.length + ' câu · Chuẩn thi thực tế',
+      fn: () => startRandom(nextNo + 1)
+    }
+  ];
+  examConfigs.forEach(cfg => {
+    const d = document.createElement('div');
+    d.className = 'part exam-card';
+    const head = document.createElement('div');
+    head.className = 'part-head';
+    const st = document.createElement('strong'); st.textContent = cfg.name;
+    const bg = document.createElement('span'); bg.className = 'part-badge'; bg.textContent = cfg.badge;
+    head.append(st, bg);
+    const sm = document.createElement('small'); sm.textContent = cfg.desc;
+    const bt = document.createElement('button'); bt.type = 'button'; bt.textContent = 'Bắt đầu thi';
+    bt.addEventListener('click', cfg.fn);
+    d.append(head, sm, bt);
+    el.appendChild(d);
+  });
+
+  const wrong = wrongData[keyName()] || [];
+  $('wrongCount').textContent = wrong.length
+    ? ('Đang lưu ' + wrong.length + ' câu làm sai gần nhất để ôn tập chuyên sâu.')
+    : 'Tuyệt vời! Hiện chưa có câu sai nào bị tồn đọng.';
+  $('retryWrongBtn').disabled = !wrong.length;
+  $('clearWrongBtn').disabled = !wrong.length;
+}
+
+function shuffle(a){
+  const x = a.slice();
+  for(let i = x.length - 1; i > 0; i--){
+    const j = Math.floor(Math.random() * (i + 1));
+    [x[i], x[j]] = [x[j], x[i]];
+  }
+  return x;
+}
+
+function shouldLockOpts(q){
+  if(q.lockOrder === true) return true;
+  const refRe = /(?:^|[^\p{L}\p{N}])(cả\s+[a-d](\s*(,|và|&|hoặc)\s*[a-d])+|(phương\s+án|đáp\s+án|ý)\s+[a-d](\s*(,|và|&|hoặc)\s*[a-d])*)(?=$|[^\p{L}\p{N}])|^\s*[a-d]\s*(,|và)\s*[a-d]\s+đều\s+(đúng|sai)|^\s*[a-d]\s+đúng\s*,?\s*[a-d]\s+sai/iu;
+  return q.opts.some(o => refRe.test(o.text));
+}
+
+function begin(title, ids, mode){
+  const validIds = ids.filter(id => BANK_BY_ID.has(id));
+  if(!validIds.length){ alert('Không tìm thấy dữ liệu câu hỏi phù hợp.'); return; }
+  const examCount = Math.min(40, validIds.length);
+  const pickedIds = mode === 'fixed'
+    ? validIds
+    : shuffle(validIds).slice(0, mode === 'random40' ? examCount : validIds.length);
+
+  session = {
+    title,
+    items: pickedIds.map(id => {
+      const q = BANK_BY_ID.get(id);
+      const clonedOpts = q.opts.map(o => ({...o}));
+      return {
+        id: q.id,
+        q: q.q,
+        opts: shouldLockOpts(q) ? clonedOpts : shuffle(clonedOpts),
+        answers: [],
+        checked: false
+      };
+    }),
+    index: 0,
+    mode,
+    submitted: false,
+    practice: !['randomAll','random40'].includes(mode)
+  };
+  lastConfig = {title, ids: validIds.slice(), mode};
+  $('quizTitle').textContent = title;
+  $('quizSub').textContent = session.items.length + ' câu · ' + (session.practice ? 'Chế độ Ôn tập (có kiểm tra đáp án)' : 'Chế độ Thi sát hạch (ẩn gợi ý số đáp án)');
+  showOnly('quiz');
+  renderQuestion();
+}
+
+function startPart(i){ const p = makeParts()[i]; begin(p.name + ' – ' + p.badge + ' (' + p.ids.length + ' câu)', p.ids, 'fixed'); }
+function startAll(pNo){ const n = pNo || (makeParts().length + 1); begin('Phần ' + n + ' – Thi tổng hợp ' + BANK.length + ' câu', BANK.map(q => q.id), 'randomAll'); }
+function startRandom(pNo){
+  const n = pNo || (makeParts().length + 2);
+  const c = Math.min(40, BANK.length);
+  begin('Phần ' + n + ' – Thi thử ' + c + ' câu ngẫu nhiên', BANK.map(q => q.id), 'random40');
+}
+function startWrong(){
+  const ids = (wrongData[keyName()] || []).filter(id => BANK_BY_ID.has(id));
+  if(!ids.length){ alert('Danh sách câu sai hiện đang trống.'); return; }
+  begin('Ôn luyện khắc phục câu sai (' + ids.length + ' câu)', ids, 'fixed');
+}
+
+function isItemCorrect(item){
+  const correctIdx = item.opts.map((o, i) => o.correct ? i : -1).filter(i => i >= 0);
+  return sameSet(item.answers, correctIdx);
+}
+
+function renderQuestion(){
+  const item = session.items[session.index], n = session.index + 1, total = session.items.length;
+  $('counter').textContent = 'Câu ' + n + ' / ' + total;
+  $('originalNo').textContent = '';
+  $('questionText').textContent = item.q;
+  const examMode = ['randomAll','random40'].includes(session.mode);
+  const multiCount = item.opts.filter(o => o.correct).length;
+  $('multiHint').textContent = examMode
+    ? ''
+    : (multiCount > 1 ? '⚡ Câu hỏi có nhiều đáp án đúng – hãy chọn đầy đủ các phương án đúng.' : 'Chọn 01 đáp án đúng nhất.');
+  $('multiHint').classList.toggle('hidden', examMode);
+
+  $('options').innerHTML = '';
+  item.opts.forEach((o, i) => {
+    const label = document.createElement('label');
+    label.className = 'opt' + (item.answers.includes(i) ? ' selected' : '');
+    if(item.checked && o.correct) label.classList.add('correct');
+    if(item.checked && item.answers.includes(i) && !o.correct) label.classList.add('wrong');
+
+    const input = document.createElement('input');
+    input.type = examMode ? 'checkbox' : (multiCount > 1 ? 'checkbox' : 'radio');
+    input.name = 'answer';
+    input.checked = item.answers.includes(i);
+    input.disabled = item.checked;
+    input.addEventListener('change', () => {
+      if(item.checked) return;
+      if(input.type === 'radio'){
+        item.answers = [i];
+      }else{
+        const set = new Set(item.answers);
+        if(input.checked) set.add(i); else set.delete(i);
+        item.answers = Array.from(set).sort((a,b) => a - b);
+      }
+      renderQuestion();
+    });
+
+    const letter = document.createElement('span');
+    letter.className = 'letter';
+    letter.textContent = String.fromCharCode(65 + i) + '.';
+
+    const txt = document.createElement('span');
+    txt.className = 'otext';
+    txt.textContent = o.text;
+
+    label.append(input, letter, txt);
+    $('options').appendChild(label);
+  });
+
+  const fb = $('answerFeedback');
+  if(item.checked){
+    const ok = isItemCorrect(item);
+    fb.className = 'feedback ' + (ok ? 'good' : 'bad');
+    const correctLetters = item.opts.map((o, i) => o.correct ? String.fromCharCode(65 + i) : null).filter(Boolean).join(', ');
+    fb.textContent = ok
+      ? 'Chính xác! Đáp án đúng: ' + correctLetters + '.'
+      : 'Chưa chính xác! Đáp án đúng phải là: ' + correctLetters + '.';
+    fb.classList.remove('hidden');
+  }else{
+    fb.className = 'feedback hidden';
+    fb.textContent = '';
+  }
+
+  $('checkBtn').classList.toggle('hidden', !session.practice);
+  $('checkBtn').disabled = !item.answers.length || item.checked;
+  $('checkBtn').textContent = item.checked ? 'Đã kiểm tra' : 'Kiểm tra đáp án';
+
+  const answeredCount = session.items.filter(x => x.answers.length > 0).length;
+  $('answered').textContent = 'Đã hoàn thành ' + answeredCount + ' / ' + total + ' câu';
+  $('bar').style.width = (total ? (answeredCount / total * 100) : 0) + '%';
+
+  $('prevBtn').disabled = session.index === 0;
+  $('nextBtn').disabled = session.index === total - 1;
+  renderQuestionNav();
+}
+
+function renderQuestionNav(){
+  const nav = $('questionNav');
+  if(!nav || !session) return;
+  nav.innerHTML = '';
+  session.items.forEach((item, i) => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.textContent = String(i + 1).padStart(2, '0');
+    const cls = [];
+    if(i === session.index) cls.push('current');
+    if(item.checked){
+      cls.push(isItemCorrect(item) ? 'nav-good' : 'nav-bad');
+    }else if(item.answers.length){
+      cls.push('answered');
+    }
+    b.className = cls.join(' ');
+    b.setAttribute('aria-label', 'Đến câu ' + (i + 1));
+    b.setAttribute('aria-current', i === session.index ? 'step' : 'false');
+    b.addEventListener('click', () => { session.index = i; renderQuestion(); });
+    nav.appendChild(b);
+  });
+}
+
+function checkAnswer(){
+  const item = session.items[session.index];
+  if(!item.answers.length){ alert('Hãy chọn ít nhất một phương án trước khi kiểm tra.'); return; }
+  item.checked = true;
+  renderQuestion();
+}
+
+function move(d){
+  session.index = Math.max(0, Math.min(session.items.length - 1, session.index + d));
+  renderQuestion();
+}
+
+function sameSet(a, b){
+  const sa = new Set(a), sb = new Set(b);
+  if(sa.size !== sb.size) return false;
+  for(const v of sa){ if(!sb.has(v)) return false; }
+  return true;
+}
+
+function confirmExitQuiz(){
+  if(session && !session.submitted && session.items.some(x => x.answers.length > 0)){
+    if(!confirm('Bài làm hiện tại chưa được nộp. Bạn có chắc muốn thoát về trang chủ?')) return;
+  }
+  goHome();
+}
+
+function submitQuiz(){
+  const unanswered = session.items.filter(x => !x.answers.length).length;
+  if(unanswered && !confirm('Còn ' + unanswered + ' câu chưa chọn đáp án. Bạn vẫn muốn nộp bài ngay?')) return;
+
+  const wrong = new Set(wrongData[keyName()] || []);
+  let correctCount = 0, wrongCount = 0, blankCount = 0;
+
+  session.items.forEach(item => {
+    if(!item.answers.length){
+      item.isBlank = true;
+      item.isCorrect = false;
+      blankCount++;
+    }else{
+      item.isBlank = false;
+      item.isCorrect = isItemCorrect(item);
+      if(item.isCorrect){
+        correctCount++;
+        wrong.delete(item.id);
+      }else{
+        wrongCount++;
+        wrong.add(item.id);
+      }
+    }
+  });
+
+  session.submitted = true;
+  wrongData[keyName()] = Array.from(wrong).filter(id => BANK_BY_ID.has(id)).sort((a,b) => a - b);
+  saveStore();
+
+  const total = session.items.length;
+  const score10 = total ? (correctCount / total * 10).toFixed(2) : '0.00';
+  const pct = total ? Math.round(correctCount / total * 100) : 0;
+
+  $('rightCount').textContent = correctCount;
+  $('wrongCountResult').textContent = wrongCount;
+  $('blankCount').textContent = blankCount;
+  $('scoreTen').textContent = score10 + ' / 10 điểm';
+  $('score').textContent = 'Đúng ' + correctCount + '/' + total + ' câu (' + pct + '%)';
+  $('resultSubtitle').textContent = session.title + ' · Người làm bài: ' + learner;
+
+  currentFilter = 'all';
+  renderReviewList();
+  $('reviewPanel').classList.remove('hidden');
+  $('toggleReview').textContent = 'Ẩn đáp án chi tiết';
+  showOnly('results');
+}
+
+function setReviewFilter(filter){
+  currentFilter = filter;
+  document.querySelectorAll('#reviewFilters .filter-btn').forEach(btn => {
+    btn.classList.toggle('active', btn.getAttribute('data-filter') === filter);
+  });
+  renderReviewList();
+}
+
+function renderReviewList(){
+  const container = $('review');
+  container.innerHTML = '';
+  if(!session) return;
+
+  let shown = 0;
+  session.items.forEach((item, i) => {
+    const statusKey = item.isBlank ? 'blank' : (item.isCorrect ? 'good' : 'bad');
+    if(currentFilter !== 'all' && currentFilter !== statusKey) return;
+    shown++;
+
+    const div = document.createElement('div');
+    div.className = 'review-entry';
+
+    const tag = document.createElement('span');
+    tag.className = 'status-tag ' + statusKey;
+    tag.textContent = item.isBlank ? 'CHƯA TRẢ LỜI' : (item.isCorrect ? 'CHÍNH XÁC' : 'CHƯA ĐÚNG');
+    div.appendChild(tag);
+
+    const q = document.createElement('h3');
+    q.textContent = 'Câu ' + (i + 1) + '. ' + item.q;
+    div.appendChild(q);
+
+    const chosen = item.answers.map(j => String.fromCharCode(65 + j));
+    const correctLetters = item.opts.map((o, j) => o.correct ? String.fromCharCode(65 + j) : null).filter(Boolean);
+
+    const chosenLine = document.createElement('div');
+    chosenLine.className = 'review-line';
+    const chosenTitle = document.createElement('strong');
+    chosenTitle.textContent = 'Phương án bạn chọn:';
+    chosenLine.appendChild(chosenTitle);
+    if(item.answers.length){
+      item.answers.forEach(j => {
+        const row = document.createElement('div');
+        row.textContent = String.fromCharCode(65 + j) + '. ' + item.opts[j].text;
+        chosenLine.appendChild(row);
+      });
+    }else{
+      const row = document.createElement('div');
+      row.textContent = '(Bỏ trống – không chọn)';
+      chosenLine.appendChild(row);
+    }
+    div.appendChild(chosenLine);
+
+    const correctLine = document.createElement('div');
+    correctLine.className = 'review-line';
+    const correctTitle = document.createElement('strong');
+    correctTitle.textContent = 'Đáp án chuẩn:';
+    correctLine.appendChild(correctTitle);
+    item.opts.forEach((o, j) => {
+      if(o.correct){
+        const row = document.createElement('div');
+        row.textContent = String.fromCharCode(65 + j) + '. ' + o.text;
+        correctLine.appendChild(row);
+      }
+    });
+    div.appendChild(correctLine);
+
+    if(!item.isCorrect && !item.isBlank){
+      const missing = correctLetters.filter(x => !chosen.includes(x));
+      const extra = chosen.filter(x => !correctLetters.includes(x));
+      const detail = document.createElement('div');
+      detail.className = 'review-line';
+      detail.style.color = 'var(--bad)';
+      const bits = [];
+      if(missing.length) bits.push('Còn thiếu ý đúng: ' + missing.join(', '));
+      if(extra.length) bits.push('Chọn thừa ý sai: ' + extra.join(', '));
+      detail.textContent = bits.join('  ·  ');
+      div.appendChild(detail);
+    }
+    container.appendChild(div);
+  });
+
+  if(!shown){
+    const empty = document.createElement('div');
+    empty.className = 'muted';
+    empty.style.padding = '12px 0';
+    empty.textContent = 'Không có câu hỏi nào thuộc nhóm bộ lọc này.';
+    container.appendChild(empty);
+  }
+}
+
+function toggleReview(){
+  const hidden = $('reviewPanel').classList.toggle('hidden');
+  $('toggleReview').textContent = hidden ? 'Hiện đáp án chi tiết' : 'Ẩn đáp án chi tiết';
+}
+
+function retryCurrent(){
+  if(!lastConfig) return;
+  begin(lastConfig.title, lastConfig.ids, lastConfig.mode);
+}
+
+function goHome(){
+  session = null;
+  renderDashboard();
+  showOnly('home');
+}
+
+function clearWrong(){
+  if(!confirm('Xóa toàn bộ danh sách câu sai đã lưu của "' + learner + '"?')) return;
+  wrongData[keyName()] = [];
+  saveStore();
+  renderDashboard();
+}
+
+// Khởi tạo sự kiện bàn phím & bảo vệ phiên thi
+$('learner').addEventListener('keydown', e => {
+  if(e.key === 'Enter'){ e.preventDefault(); enterApp(); }
+});
+window.addEventListener('beforeunload', e => {
+  if(session && !session.submitted && session.items.some(x => x.answers.length > 0)){
+    e.preventDefault();
+    e.returnValue = '';
+  }
+});
+if($('bankBadge')) $('bankBadge').textContent = 'Ngân hàng đề: ' + BANK.length + ' câu';
+renderRecentLearners();
+</script>
+</body>
+</html>
