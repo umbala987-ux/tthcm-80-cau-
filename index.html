@@ -185,7 +185,7 @@ header p{margin:0;color:#F3DFC8;font-size:15px}
 }
 .zalo-pill:active{transform:translateY(1px)}
 .zalo-pill:focus-visible{outline:2px solid var(--gold-400);outline-offset:2px}
-main{max-width:1000px;width:100%;margin:20px auto;padding:0 14px 32px;flex:1}
+main{max-width:1000px;width:100%;margin:20px auto;padding:0 14px calc(36px + env(safe-area-inset-bottom,0px));flex:1}
 .panel,.question-card{
   background:var(--surface);
   border:1px solid var(--line);
@@ -235,6 +235,17 @@ button.secondary{
   box-shadow:none;
 }
 button.secondary:hover:not(:disabled){background:#ECE1D2;filter:none}
+button.submit-safe{
+  background:var(--pale);
+  color:var(--amber-700);
+  border:1.5px solid #E2B47E;
+  box-shadow:none;
+}
+button.submit-safe:hover:not(:disabled){
+  background:var(--pale-strong);
+  border-color:var(--gold-500);
+  filter:none;
+}
 button.danger{
   background:var(--bad-bg);
   color:var(--bad);
@@ -296,6 +307,19 @@ button:disabled{opacity:.45;cursor:not-allowed;box-shadow:none}
 .part button{margin-top:auto;align-self:flex-start;padding:9px 13px;font-size:14px;white-space:normal}
 .hidden{display:none!important}
 .topline{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}
+.top-quiz-info{flex:1 1 210px;min-width:0}
+.top-quiz-actions{display:flex;gap:7px;align-items:center;flex:0 0 auto}
+.nav-panel-head{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:10px;
+  cursor:pointer;
+  user-select:none;
+}
+.nav-panel-info{flex:1 1 auto;min-width:0}
+.nav-panel-info h3{margin:0 0 2px}
+.nav-toggle-btn{flex:0 0 auto;white-space:nowrap}
 .progress{height:9px;background:#EAE0D3;border-radius:99px;overflow:hidden;margin:12px 0 4px}
 .progress span{
   display:block;
@@ -339,17 +363,36 @@ button:disabled{opacity:.45;cursor:not-allowed;box-shadow:none}
 }
 .question-nav button:focus-visible{outline:3px solid var(--gold-500);outline-offset:2px}
 @media(min-width:600px){.question-nav{grid-template-columns:repeat(10,minmax(0,1fr))}}
-.qtext{font-size:18px;font-weight:700;margin:6px 0 12px;white-space:pre-wrap;color:var(--earth-950)}
+.qcard-meta{
+  display:flex;
+  align-items:center;
+  gap:7px;
+  flex-wrap:wrap;
+  margin-bottom:8px;
+}
+.qnum-pill{
+  display:inline-flex;
+  align-items:center;
+  font-size:12.5px;
+  font-weight:800;
+  color:var(--amber-700);
+  background:var(--pale);
+  border:1px solid #E8C79E;
+  padding:4px 10px;
+  border-radius:8px;
+  white-space:nowrap;
+  letter-spacing:0.01em;
+}
+.qtext{font-size:18px;font-weight:700;margin:2px 0 12px;white-space:pre-wrap;color:var(--earth-950)}
 .hint-pill{
   display:inline-block;
-  font-size:13px;
+  font-size:12.5px;
   font-weight:650;
   color:var(--earth-800);
   background:var(--surface-alt);
   border:1px solid var(--line);
   padding:4px 10px;
   border-radius:8px;
-  margin-bottom:6px;
 }
 .opt{
   display:flex;
@@ -373,8 +416,13 @@ button:disabled{opacity:.45;cursor:not-allowed;box-shadow:none}
 .feedback{margin-top:12px;padding:12px 14px;border-radius:11px;font-weight:700}
 .feedback.good{background:var(--good-bg);color:var(--good);border:1px solid var(--good-border)}
 .feedback.bad{background:var(--bad-bg);color:var(--bad);border:1px solid var(--bad-border)}
-.nav{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-top:15px}
-.smallbtn{padding:7px 11px;font-size:13px}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-top:15px}
+.nav button{white-space:nowrap}
+@media(min-width:601px){.nav button.nav-check{margin-left:auto}}
+.finish-panel{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.finish-tip{flex:1 1 auto}
+.finish-submit{flex:0 0 auto;white-space:nowrap}
+.smallbtn{padding:7px 11px;font-size:13px;white-space:nowrap}
 .result-summary{
   padding:20px;
   border-top:4px solid var(--gold-500);
@@ -478,8 +526,14 @@ footer{
   main{margin-top:12px}
   .panel,.question-card{padding:14px}
   .grid{grid-template-columns:1fr}
+  .nav-panel-info h3{font-size:15.5px}
+  #navHintText{font-size:13px}
   .qtext{font-size:17px}
-  .nav button{flex:1 1 calc(50% - 6px)}
+  .nav{gap:8px;margin-top:13px}
+  .nav button{flex:1 1 calc(50% - 4px);padding:10px 8px;font-size:14.5px;white-space:nowrap}
+  .nav button.nav-check{flex:1 1 100%;order:-1}
+  .finish-panel{flex-direction:column;align-items:stretch;gap:11px}
+  .finish-submit{width:100%;text-align:center}
   .result-stats strong{font-size:23px}
   .score-ten{font-size:25px}
   .brand-pill{display:none}
@@ -559,11 +613,14 @@ footer{
 <section id="quiz" class="hidden">
   <div class="panel">
     <div class="topline">
-      <div>
+      <div class="top-quiz-info">
         <h2 id="quizTitle" style="margin-bottom:3px"></h2>
         <div class="muted" id="quizSub"></div>
       </div>
-      <button type="button" class="secondary smallbtn" onclick="confirmExitQuiz()">Thoát bài</button>
+      <div class="top-quiz-actions">
+        <button type="button" class="submit-safe smallbtn" id="topSubmitBtn" onclick="submitQuiz()">Nộp bài</button>
+        <button type="button" class="secondary smallbtn" onclick="confirmExitQuiz()">Thoát bài</button>
+      </div>
     </div>
     <div class="topline" style="margin-top:10px">
       <span id="counter" class="qnum"></span>
@@ -572,28 +629,36 @@ footer{
     <div class="progress"><span id="bar"></span></div>
   </div>
 
-  <div class="panel">
-    <h3>Bảng điều hướng câu hỏi</h3>
-    <div class="muted">Bấm vào số thứ tự bất kỳ để chuyển nhanh đến câu muốn làm.</div>
+  <div class="panel nav-panel">
+    <div class="nav-panel-head" onclick="toggleQuestionNav()">
+      <div class="nav-panel-info">
+        <h3>Bảng điều hướng câu hỏi</h3>
+        <div class="muted" id="navHintText">Bấm vào số thứ tự bất kỳ để chuyển nhanh đến câu muốn làm.</div>
+      </div>
+      <button type="button" class="secondary smallbtn nav-toggle-btn" id="navToggleBtn" aria-expanded="true" aria-controls="questionNav" onclick="event.stopPropagation();toggleQuestionNav()">Thu gọn ▴</button>
+    </div>
     <div id="questionNav" class="question-nav"></div>
   </div>
 
-  <div class="question-card">
+  <div class="question-card" id="questionCard">
     <div class="qnum" id="originalNo"></div>
+    <div class="qcard-meta">
+      <span class="qnum-pill" id="cardCounter"></span>
+      <span id="multiHint" class="hint-pill"></span>
+    </div>
     <div class="qtext" id="questionText"></div>
-    <div id="multiHint" class="hint-pill"></div>
     <div id="options"></div>
     <div id="answerFeedback" class="feedback hidden"></div>
     <div class="nav">
       <button type="button" class="secondary" id="prevBtn" onclick="move(-1)">← Câu trước</button>
+      <button type="button" class="nav-check hidden" id="checkBtn" onclick="checkAnswer()">Kiểm tra đáp án</button>
       <button type="button" class="secondary" id="nextBtn" onclick="move(1)">Câu tiếp →</button>
-      <button type="button" class="secondary hidden" id="checkBtn" onclick="checkAnswer()">Kiểm tra đáp án</button>
-      <button type="button" id="submitBtn" onclick="submitQuiz()">Nộp bài</button>
     </div>
   </div>
 
-  <div class="panel">
-    <div class="muted">Mẹo làm bài: Có thể chuyển qua lại giữa các câu trước khi nộp. Đối với câu có nhiều đáp án đúng, cần tích chọn đầy đủ tất cả các phương án đúng và không chọn phương án nhiễu.</div>
+  <div class="panel finish-panel">
+    <div class="muted finish-tip">Mẹo làm bài: Có thể chuyển qua lại giữa các câu trước khi nộp. Đối với câu có nhiều đáp án đúng, cần tích chọn đầy đủ tất cả các phương án đúng và không chọn phương án nhiễu.</div>
+    <button type="button" class="submit-safe finish-submit" id="submitBtn" onclick="submitQuiz()">Nộp bài &amp; Chấm điểm</button>
   </div>
 </section>
 
@@ -660,7 +725,7 @@ const STORAGE = 'quiz_wrong_v1_tu-tuong-ho-chi-minh-ve-quan-su-80cau';
 const META_STORAGE = 'quiz_meta_v3_tu-tuong-ho-chi-minh-ve-quan-su-80cau';
 const BANK_BY_ID = new Map(BANK.map(q => [q.id, q]));
 
-let learner = '', wrongData = {}, metaData = {last:'', names:{}}, session = null, lastConfig = null, currentFilter = 'all';
+let learner = '', wrongData = {}, metaData = {last:'', names:{}}, session = null, lastConfig = null, currentFilter = 'all', navCollapsed = false;
 
 const $ = id => document.getElementById(id);
 
@@ -884,10 +949,32 @@ function begin(title, ids, mode){
     practice: !['randomAll','random40'].includes(mode)
   };
   lastConfig = {title, ids: validIds.slice(), mode};
+  navCollapsed = window.matchMedia('(max-width: 600px)').matches;
   $('quizTitle').textContent = title;
   $('quizSub').textContent = session.items.length + ' câu · ' + (session.practice ? 'Chế độ Ôn tập (có kiểm tra đáp án)' : 'Chế độ Thi sát hạch (ẩn gợi ý số đáp án)');
   showOnly('quiz');
   renderQuestion();
+}
+
+function toggleQuestionNav(){
+  if(!session) return;
+  navCollapsed = !navCollapsed;
+  syncNavCollapseUI();
+}
+
+function syncNavCollapseUI(){
+  const nav = $('questionNav'), btn = $('navToggleBtn'), hint = $('navHintText');
+  if(!nav || !btn || !session) return;
+  const total = session.items.length;
+  const answeredCount = session.items.filter(x => x.answers.length > 0).length;
+  nav.classList.toggle('hidden', navCollapsed);
+  btn.setAttribute('aria-expanded', navCollapsed ? 'false' : 'true');
+  btn.textContent = navCollapsed ? 'Mở bảng ▾' : 'Thu gọn ▴';
+  if(hint){
+    hint.textContent = navCollapsed
+      ? ('Đã chọn ' + answeredCount + '/' + total + ' câu · Bấm để mở danh sách chuyển nhanh')
+      : 'Bấm vào số thứ tự bất kỳ để chuyển nhanh đến câu muốn làm.';
+  }
 }
 
 function startPart(i){ const p = makeParts()[i]; begin(p.name + ' – ' + p.badge + ' (' + p.ids.length + ' câu)', p.ids, 'fixed'); }
@@ -911,13 +998,14 @@ function isItemCorrect(item){
 function renderQuestion(){
   const item = session.items[session.index], n = session.index + 1, total = session.items.length;
   $('counter').textContent = 'Câu ' + n + ' / ' + total;
+  if($('cardCounter')) $('cardCounter').textContent = 'Câu ' + n + '/' + total;
   $('originalNo').textContent = '';
   $('questionText').textContent = item.q;
   const examMode = ['randomAll','random40'].includes(session.mode);
   const multiCount = item.opts.filter(o => o.correct).length;
   $('multiHint').textContent = examMode
     ? ''
-    : (multiCount > 1 ? '⚡ Câu hỏi có nhiều đáp án đúng – hãy chọn đầy đủ các phương án đúng.' : 'Chọn 01 đáp án đúng nhất.');
+    : (multiCount > 1 ? '⚡ Chọn đầy đủ các đáp án đúng.' : 'Chọn 01 đáp án đúng nhất.');
   $('multiHint').classList.toggle('hidden', examMode);
 
   $('options').innerHTML = '';
@@ -970,17 +1058,32 @@ function renderQuestion(){
     fb.textContent = '';
   }
 
-  $('checkBtn').classList.toggle('hidden', !session.practice);
-  $('checkBtn').disabled = !item.answers.length || item.checked;
-  $('checkBtn').textContent = item.checked ? 'Đã kiểm tra' : 'Kiểm tra đáp án';
-
   const answeredCount = session.items.filter(x => x.answers.length > 0).length;
+  const isLast = session.index === total - 1;
+  const allDone = total > 0 && answeredCount === total;
+
+  const checkBtn = $('checkBtn'), nextBtn = $('nextBtn'), submitBtn = $('submitBtn'), topSubmitBtn = $('topSubmitBtn');
+  if(session.practice){
+    checkBtn.className = item.checked ? 'secondary nav-check' : 'nav-check';
+    checkBtn.disabled = !item.answers.length || item.checked;
+    checkBtn.textContent = item.checked ? 'Đã kiểm tra ✓' : 'Kiểm tra đáp án';
+    nextBtn.className = (item.checked && !isLast) ? '' : 'secondary';
+  }else{
+    checkBtn.className = 'nav-check hidden';
+    nextBtn.className = !isLast ? '' : 'secondary';
+  }
+
+  const highlightSubmit = session.practice ? (allDone || (isLast && item.checked)) : (allDone || isLast);
+  if(submitBtn) submitBtn.className = (highlightSubmit ? '' : 'submit-safe ') + 'finish-submit';
+  if(topSubmitBtn) topSubmitBtn.className = (highlightSubmit ? '' : 'submit-safe ') + 'smallbtn';
+
   $('answered').textContent = 'Đã hoàn thành ' + answeredCount + ' / ' + total + ' câu';
   $('bar').style.width = (total ? (answeredCount / total * 100) : 0) + '%';
 
   $('prevBtn').disabled = session.index === 0;
-  $('nextBtn').disabled = session.index === total - 1;
+  nextBtn.disabled = isLast;
   renderQuestionNav();
+  syncNavCollapseUI();
 }
 
 function renderQuestionNav(){
@@ -1001,7 +1104,11 @@ function renderQuestionNav(){
     b.className = cls.join(' ');
     b.setAttribute('aria-label', 'Đến câu ' + (i + 1));
     b.setAttribute('aria-current', i === session.index ? 'step' : 'false');
-    b.addEventListener('click', () => { session.index = i; renderQuestion(); });
+    b.addEventListener('click', () => {
+      session.index = i;
+      if(window.matchMedia('(max-width: 600px)').matches) navCollapsed = true;
+      renderQuestion();
+    });
     nav.appendChild(b);
   });
 }
@@ -1016,6 +1123,10 @@ function checkAnswer(){
 function move(d){
   session.index = Math.max(0, Math.min(session.items.length - 1, session.index + d));
   renderQuestion();
+  const card = $('questionCard');
+  if(card && card.getBoundingClientRect().top < 0){
+    card.scrollIntoView({behavior:'smooth', block:'start'});
+  }
 }
 
 function sameSet(a, b){
